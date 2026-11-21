@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added first base files and folders for the first backend-developer course exam">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added first draft of database-script + ER-diagram as png file (from the exam pdf).">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/database.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/database.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,7 +20,7 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="6" />
+    <option name="cachedIndexableFilesCount" value="25" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -33,105 +33,117 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "xaldron"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/xaldron/Flask-eksamen.git",
+    "accountId": "56e8ae99-7c9f-4f2b-9755-8dce83dc3bfb"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.1632477527604E-310" />
-      <entry key="MS500" value="1.330106608642326E-62" />
-      <entry key="S2" value="3.3973465012649656E-16" />
-      <entry key="S5" value="7.039982313378433E-7" />
-      <entry key="S10" value="0.001412115710930445" />
-      <entry key="S30" value="0.5859405373948816" />
-      <entry key="S60" value="3.84379626251906" />
-      <entry key="M2" value="13.205997474248202" />
-      <entry key="M5" value="39.78894177328122" />
-      <entry key="M10" value="71.92798661987821" />
-      <entry key="M15" value="94.08830534014523" />
-      <entry key="M30" value="130.0497700121032" />
-      <entry key="H1" value="156.64321173118708" />
-      <entry key="H2" value="173.03772288469955" />
-      <entry key="H4" value="182.1705603461158" />
-      <entry key="D1" value="190.31086409656027" />
-      <entry key="W1" value="191.75741411698368" />
+      <entry key="MS100" value="1.4603172103450377" />
+      <entry key="MS500" value="2.105680931363378" />
+      <entry key="S2" value="4.226392388241762" />
+      <entry key="S5" value="8.111324259467434" />
+      <entry key="S10" value="12.047259976416234" />
+      <entry key="S30" value="21.24530827699698" />
+      <entry key="S60" value="37.26794231666413" />
+      <entry key="M2" value="70.39668013708656" />
+      <entry key="M5" value="139.72288472956475" />
+      <entry key="M10" value="204.46772749660602" />
+      <entry key="M15" value="250.06475987674204" />
+      <entry key="M30" value="352.3970208579398" />
+      <entry key="H1" value="481.4202091843832" />
+      <entry key="H2" value="602.1919065576757" />
+      <entry key="H4" value="688.7308762248955" />
+      <entry key="D1" value="780.1472219412523" />
+      <entry key="W1" value="797.9631863463067" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.000000100939907" />
-      <entry key="MS500" value="1.0398852740259048" />
-      <entry key="S2" value="1.44689258117896" />
-      <entry key="S5" value="1.724601578355829" />
-      <entry key="S10" value="1.8650382284731304" />
-      <entry key="S30" value="3.111337630675854" />
-      <entry key="S60" value="6.309987946130452" />
-      <entry key="M2" value="12.315111595346844" />
-      <entry key="M5" value="24.98799125771788" />
-      <entry key="M10" value="35.44800746539351" />
-      <entry key="M15" value="40.73852423988641" />
-      <entry key="M30" value="47.62171023391527" />
-      <entry key="H1" value="51.91835588289403" />
-      <entry key="H2" value="54.347935409956264" />
-      <entry key="H4" value="55.644272472646755" />
-      <entry key="D1" value="56.76974805436112" />
-      <entry key="W1" value="56.96699927303669" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.806958167375275E-143" />
+      <entry key="S5" value="9.998915554936462E-58" />
+      <entry key="S10" value="4.263294467612853E-29" />
+      <entry key="S30" value="5.522935428719494E-10" />
+      <entry key="S60" value="3.8339803178071774E-5" />
+      <entry key="M2" value="0.01454540854876125" />
+      <entry key="M5" value="0.7491383708405455" />
+      <entry key="M10" value="3.411538332229534" />
+      <entry key="M15" value="6.44783094757398" />
+      <entry key="M30" value="17.036965808715323" />
+      <entry key="H1" value="35.86371545945903" />
+      <entry key="H2" value="56.15492339711842" />
+      <entry key="H4" value="71.50178266527506" />
+      <entry key="D1" value="88.15461587375722" />
+      <entry key="W1" value="91.43907217964774" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.211885732586521E-4" />
-      <entry key="MS500" value="0.25610319938482706" />
-      <entry key="S2" value="1.0487271257585782" />
-      <entry key="S5" value="1.5229435829457674" />
-      <entry key="S10" value="1.755057333055001" />
-      <entry key="S30" value="3.6164208581147843" />
-      <entry key="S60" value="10.046486640477148" />
-      <entry key="M2" value="25.400081976658203" />
-      <entry key="M5" value="64.6709746829846" />
-      <entry key="M10" value="107.29589347284482" />
-      <entry key="M15" value="134.76240269013368" />
-      <entry key="M30" value="177.63080523142267" />
-      <entry key="H1" value="208.53819017908626" />
-      <entry key="H2" value="227.37304194492043" />
-      <entry key="H4" value="237.80826727501264" />
-      <entry key="D1" value="247.07947973733422" />
-      <entry key="W1" value="248.72425064893957" />
+      <entry key="MS100" value="0.5372935699595298" />
+      <entry key="MS500" value="1.6585107837715984" />
+      <entry key="S2" value="4.085269979630919" />
+      <entry key="S5" value="8.050307484406733" />
+      <entry key="S10" value="12.015179953304587" />
+      <entry key="S30" value="21.23341852909303" />
+      <entry key="S60" value="37.26093341091873" />
+      <entry key="M2" value="70.40604158915887" />
+      <entry key="M5" value="140.46197790874362" />
+      <entry key="M10" value="207.86322491614243" />
+      <entry key="M15" value="256.4946445083772" />
+      <entry key="M30" value="369.414194137293" />
+      <entry key="H1" value="517.2650054186748" />
+      <entry key="H2" value="658.3324990399229" />
+      <entry key="H4" value="760.2236317563782" />
+      <entry key="D1" value="868.2999933142985" />
+      <entry key="W1" value="889.401985391" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MNb27jg8Icwp7Bbg02L6cd36ni" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "DatabaseDriversLRU": [
-      "mysql"
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -147,7 +159,9 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1795193762657</updated>
-      <workItem from="1795193763698" duration="4162000" />
+      <workItem from="1795193763698" duration="4238000" />
+      <workItem from="1795260016867" duration="654000" />
+      <workItem from="1795277025463" duration="6356000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -156,14 +170,33 @@
       <option name="presentableId" value="LOCAL−00001" />
       <updated>1795196400225</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL−00002" summary="Added first draft of database-script + ER-diagram as png file (from the exam pdf).">
+      <option name="closed" value="true" />
+      <created>1795197989936</created>
+      <option name="number" value="LOCAL−00002" />
+      <option name="presentableId" value="LOCAL−00002" />
+      <updated>1795197989936</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added first base files and folders for the first backend-developer course exam" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added first base files and folders for the first backend-developer course exam" />
+    <MESSAGE value="Added first draft of database-script + ER-diagram as png file (from the exam pdf)." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added first draft of database-script + ER-diagram as png file (from the exam pdf)." />
   </component>
 </project>
