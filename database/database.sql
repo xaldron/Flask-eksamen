@@ -52,7 +52,8 @@ CREATE TABLE IF NOT EXISTS stays (
 
     PRIMARY KEY (stay_id),
     FOREIGN KEY (pet_id) REFERENCES pets(pet_id),
-    FOREIGN KEY (room_id) REFERENCES rooms(room_id)
+    FOREIGN KEY (room_id) REFERENCES rooms(room_id),
+    CHECK (check_out > check_in)
 );
 
 

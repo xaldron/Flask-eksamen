@@ -1,0 +1,25 @@
+# Import libraries and dependencies
+import os
+
+from flask import Flask, render_template
+from dotenv import load_dotenv
+
+# Load environment variables and create the Flask application.
+load_dotenv()
+app = Flask(__name__)
+
+# Configure the database connection
+DATABASE_CONFIG: dict = {
+    "host": os.getenv("DB_HOST", "localhost"),
+    "port": int(os.getenv("DB_PORT", "3306")),
+    "user": os.getenv("DB_USER", ""),
+    "password": os.getenv("DB_PASSWORD", ""),
+    "database": os.getenv("DB_NAME", ""),
+}
+@app.get("/")
+def index():
+    return render_template("stays.html")
+
+
+if __name__ == "__main__":
+    app.run(debug=True)

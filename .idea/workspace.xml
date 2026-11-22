@@ -4,10 +4,16 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added first draft of database-script + ER-diagram as png file (from the exam pdf).">
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README">
+      <change afterPath="$PROJECT_DIR$/src/library/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/library/models/stay.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/database.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/database.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/library/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/__init__.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,12 +26,13 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="25" />
+    <option name="cachedIndexableFilesCount" value="27" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="HTML File" />
         <option value="Python Script" />
       </list>
     </option>
@@ -33,79 +40,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "xaldron"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;xaldron&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/xaldron/Flask-eksamen.git",
-    "accountId": "56e8ae99-7c9f-4f2b-9755-8dce83dc3bfb"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/xaldron/Flask-eksamen.git&quot;,
+    &quot;accountId&quot;: &quot;56e8ae99-7c9f-4f2b-9755-8dce83dc3bfb&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4603172103450377" />
-      <entry key="MS500" value="2.105680931363378" />
-      <entry key="S2" value="4.226392388241762" />
-      <entry key="S5" value="8.111324259467434" />
-      <entry key="S10" value="12.047259976416234" />
-      <entry key="S30" value="21.24530827699698" />
-      <entry key="S60" value="37.26794231666413" />
-      <entry key="M2" value="70.39668013708656" />
-      <entry key="M5" value="139.72288472956475" />
-      <entry key="M10" value="204.46772749660602" />
-      <entry key="M15" value="250.06475987674204" />
-      <entry key="M30" value="352.3970208579398" />
-      <entry key="H1" value="481.4202091843832" />
-      <entry key="H2" value="602.1919065576757" />
-      <entry key="H4" value="688.7308762248955" />
-      <entry key="D1" value="780.1472219412523" />
-      <entry key="W1" value="797.9631863463067" />
+      <entry key="MS100" value="1.0000000000003129" />
+      <entry key="MS500" value="1.003161998155051" />
+      <entry key="S2" value="1.3290450267667513" />
+      <entry key="S5" value="2.516035396359774" />
+      <entry key="S10" value="4.059006780691178" />
+      <entry key="S30" value="6.580361339493029" />
+      <entry key="S60" value="9.333577206408641" />
+      <entry key="M2" value="15.530648007344745" />
+      <entry key="M5" value="31.333476550533156" />
+      <entry key="M10" value="45.9087723397757" />
+      <entry key="M15" value="54.12887008500255" />
+      <entry key="M30" value="69.01159887874442" />
+      <entry key="H1" value="112.24308592159733" />
+      <entry key="H2" value="261.06715828985654" />
+      <entry key="H4" value="514.3773912277408" />
+      <entry key="D1" value="1009.3712240849267" />
+      <entry key="W1" value="1142.0254265069627" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.806958167375275E-143" />
-      <entry key="S5" value="9.998915554936462E-58" />
-      <entry key="S10" value="4.263294467612853E-29" />
-      <entry key="S30" value="5.522935428719494E-10" />
-      <entry key="S60" value="3.8339803178071774E-5" />
-      <entry key="M2" value="0.01454540854876125" />
-      <entry key="M5" value="0.7491383708405455" />
-      <entry key="M10" value="3.411538332229534" />
-      <entry key="M15" value="6.44783094757398" />
-      <entry key="M30" value="17.036965808715323" />
-      <entry key="H1" value="35.86371545945903" />
-      <entry key="H2" value="56.15492339711842" />
-      <entry key="H4" value="71.50178266527506" />
-      <entry key="D1" value="88.15461587375722" />
-      <entry key="W1" value="91.43907217964774" />
+      <entry key="MS500" value="1.1104689194248183E-95" />
+      <entry key="S2" value="1.825477993999167E-24" />
+      <entry key="S5" value="3.195586963501497E-10" />
+      <entry key="S10" value="1.7876222317701005E-5" />
+      <entry key="S30" value="0.026687988922535558" />
+      <entry key="S60" value="0.20296020316920846" />
+      <entry key="M2" value="0.8013956794657701" />
+      <entry key="M5" value="2.6126829407796954" />
+      <entry key="M10" value="4.374196644818603" />
+      <entry key="M15" value="5.307582777144205" />
+      <entry key="M30" value="6.9505798436140624" />
+      <entry key="H1" value="11.074190605440032" />
+      <entry key="H2" value="24.82802117399132" />
+      <entry key="H4" value="50.26391085314433" />
+      <entry key="D1" value="104.1887733291133" />
+      <entry key="W1" value="119.25532203971558" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5372935699595298" />
-      <entry key="MS500" value="1.6585107837715984" />
-      <entry key="S2" value="4.085269979630919" />
-      <entry key="S5" value="8.050307484406733" />
-      <entry key="S10" value="12.015179953304587" />
-      <entry key="S30" value="21.23341852909303" />
-      <entry key="S60" value="37.26093341091873" />
-      <entry key="M2" value="70.40604158915887" />
-      <entry key="M5" value="140.46197790874362" />
-      <entry key="M10" value="207.86322491614243" />
-      <entry key="M15" value="256.4946445083772" />
-      <entry key="M30" value="369.414194137293" />
-      <entry key="H1" value="517.2650054186748" />
-      <entry key="H2" value="658.3324990399229" />
-      <entry key="H4" value="760.2236317563782" />
-      <entry key="D1" value="868.2999933142985" />
-      <entry key="W1" value="889.401985391" />
+      <entry key="MS100" value="0.9460576467258938" />
+      <entry key="MS500" value="0.9921023873708672" />
+      <entry key="S2" value="1.3254859019292566" />
+      <entry key="S5" value="2.513421884352616" />
+      <entry key="S10" value="4.056882917320325" />
+      <entry key="S30" value="6.594251994714563" />
+      <entry key="S60" value="9.487866505167329" />
+      <entry key="M2" value="16.243884369369955" />
+      <entry key="M5" value="33.8526639860082" />
+      <entry key="M10" value="50.21389317645641" />
+      <entry key="M15" value="59.383332829651216" />
+      <entry key="M30" value="75.93036147321156" />
+      <entry key="H1" value="123.29674468564892" />
+      <entry key="H2" value="285.8794293226713" />
+      <entry key="H4" value="564.629185381684" />
+      <entry key="D1" value="1113.55661187011" />
+      <entry key="W1" value="1261.28021228338" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,6 +126,7 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
@@ -161,7 +169,10 @@
       <updated>1795193762657</updated>
       <workItem from="1795193763698" duration="4238000" />
       <workItem from="1795260016867" duration="654000" />
-      <workItem from="1795277025463" duration="6356000" />
+      <workItem from="1795277025463" duration="6430000" />
+      <workItem from="1795347586159" duration="2053000" />
+      <workItem from="1795355894068" duration="5761000" />
+      <workItem from="1795363136317" duration="6284000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -177,7 +188,14 @@
       <option name="presentableId" value="LOCAL−00002" />
       <updated>1795197989936</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL−00003" summary="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README">
+      <option name="closed" value="true" />
+      <created>1795283416514</created>
+      <option name="number" value="LOCAL−00003" />
+      <option name="presentableId" value="LOCAL−00003" />
+      <updated>1795283416514</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -197,6 +215,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added first base files and folders for the first backend-developer course exam" />
     <MESSAGE value="Added first draft of database-script + ER-diagram as png file (from the exam pdf)." />
-    <option name="LAST_COMMIT_MESSAGE" value="Added first draft of database-script + ER-diagram as png file (from the exam pdf)." />
+    <MESSAGE value="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README" />
   </component>
 </project>
