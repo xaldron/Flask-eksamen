@@ -5,7 +5,34 @@
 {% block content %}
     <h2>Liste over opphold</h2>
     <p>
-        Her kommer oppdatert siden for ditt/datt
+        Tentativ liste over opphold
     </p>
+
+    {% if stays %}
+        <table class="table table-bordered">
+            <thead>
+            <tr class="theme-info">
+                <th scope="col">Innsjekk:</th>
+                <th scope="col">Utsjekk:</th>
+                <th scope="col">Navn på dyr:</th>
+                <th scope="col">Navn på eier:</th>
+                <th scope="col">Rom:</th>
+            </tr>
+            </thead>
+        <tbody>
+            {% for stay in stays %}
+                <tr>
+                    <td class="theme-info">{{ stay[0] }}</td>
+                    <td class="theme-info">{{ stay[1] }}</td>
+                    <td class="theme-info">{{ stay[2] }}</td>
+                    <td class="theme-info">{{ stay[3] }}</td>
+                    <td class="theme-info">{{ stay[4] }}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+     </table>
+    {% else %}
+        <p>Ingen opphold er regisrert</p>
+    {% endif %}
 
 {% endblock %}

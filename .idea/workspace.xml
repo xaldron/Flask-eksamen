@@ -4,16 +4,14 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README">
-      <change afterPath="$PROJECT_DIR$/src/library/database.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/library/models/stay.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/templates/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added first drafts of classes in library and models. Added base HTML file, tried and tested with a few bootstrap styling classes. Updated database script to check that check in cannot be later than check out.">
+      <change afterPath="$PROJECT_DIR$/src/library/stay_repository.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/database.sql" beforeDir="false" afterPath="$PROJECT_DIR$/database/database.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/library/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/library/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/base.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/templates/stays.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,7 +24,7 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="27" />
+    <option name="cachedIndexableFilesCount" value="30" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -58,61 +56,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000003129" />
-      <entry key="MS500" value="1.003161998155051" />
-      <entry key="S2" value="1.3290450267667513" />
-      <entry key="S5" value="2.516035396359774" />
-      <entry key="S10" value="4.059006780691178" />
-      <entry key="S30" value="6.580361339493029" />
-      <entry key="S60" value="9.333577206408641" />
-      <entry key="M2" value="15.530648007344745" />
-      <entry key="M5" value="31.333476550533156" />
-      <entry key="M10" value="45.9087723397757" />
-      <entry key="M15" value="54.12887008500255" />
-      <entry key="M30" value="69.01159887874442" />
-      <entry key="H1" value="112.24308592159733" />
-      <entry key="H2" value="261.06715828985654" />
-      <entry key="H4" value="514.3773912277408" />
-      <entry key="D1" value="1009.3712240849267" />
-      <entry key="W1" value="1142.0254265069627" />
+      <entry key="MS100" value="1.2195930277643994" />
+      <entry key="MS500" value="2.1012442605046613" />
+      <entry key="S2" value="3.6186558350481857" />
+      <entry key="S5" value="7.957327621369249" />
+      <entry key="S10" value="15.310784820835625" />
+      <entry key="S30" value="35.038041094470856" />
+      <entry key="S60" value="48.48966939166309" />
+      <entry key="M2" value="59.049066358084815" />
+      <entry key="M5" value="68.0796103107651" />
+      <entry key="M10" value="76.00669891891808" />
+      <entry key="M15" value="88.70748745651828" />
+      <entry key="M30" value="150.24821067813883" />
+      <entry key="H1" value="275.5454786570379" />
+      <entry key="H2" value="481.8174104016534" />
+      <entry key="H4" value="790.6779603410562" />
+      <entry key="D1" value="1458.3274796582168" />
+      <entry key="W1" value="1653.1266531901872" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1104689194248183E-95" />
-      <entry key="S2" value="1.825477993999167E-24" />
-      <entry key="S5" value="3.195586963501497E-10" />
-      <entry key="S10" value="1.7876222317701005E-5" />
-      <entry key="S30" value="0.026687988922535558" />
-      <entry key="S60" value="0.20296020316920846" />
-      <entry key="M2" value="0.8013956794657701" />
-      <entry key="M5" value="2.6126829407796954" />
-      <entry key="M10" value="4.374196644818603" />
-      <entry key="M15" value="5.307582777144205" />
-      <entry key="M30" value="6.9505798436140624" />
-      <entry key="H1" value="11.074190605440032" />
-      <entry key="H2" value="24.82802117399132" />
-      <entry key="H4" value="50.26391085314433" />
-      <entry key="D1" value="104.1887733291133" />
-      <entry key="W1" value="119.25532203971558" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.6877812527109356E-139" />
+      <entry key="S10" value="6.788455030755957E-70" />
+      <entry key="S30" value="1.3675455295073193E-23" />
+      <entry key="S60" value="5.217235764795703E-12" />
+      <entry key="M2" value="3.293265005610503E-6" />
+      <entry key="M5" value="0.013417572879746233" />
+      <entry key="M10" value="0.35488712775763065" />
+      <entry key="M15" value="1.4374442156952363" />
+      <entry key="M30" value="7.9490378743466925" />
+      <entry key="H1" value="22.006112752515065" />
+      <entry key="H2" value="43.915200914391264" />
+      <entry key="H4" value="76.04734593889788" />
+      <entry key="D1" value="148.25370004033178" />
+      <entry key="W1" value="169.97344272829224" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9460576467258938" />
-      <entry key="MS500" value="0.9921023873708672" />
-      <entry key="S2" value="1.3254859019292566" />
-      <entry key="S5" value="2.513421884352616" />
-      <entry key="S10" value="4.056882917320325" />
-      <entry key="S30" value="6.594251994714563" />
-      <entry key="S60" value="9.487866505167329" />
-      <entry key="M2" value="16.243884369369955" />
-      <entry key="M5" value="33.8526639860082" />
-      <entry key="M10" value="50.21389317645641" />
-      <entry key="M15" value="59.383332829651216" />
-      <entry key="M30" value="75.93036147321156" />
-      <entry key="H1" value="123.29674468564892" />
-      <entry key="H2" value="285.8794293226713" />
-      <entry key="H4" value="564.629185381684" />
-      <entry key="D1" value="1113.55661187011" />
-      <entry key="W1" value="1261.28021228338" />
+      <entry key="MS100" value="1.1877288160133077" />
+      <entry key="MS500" value="2.091139518574702" />
+      <entry key="S2" value="3.6143879289599137" />
+      <entry key="S5" value="7.951649308437935" />
+      <entry key="S10" value="15.29917324766955" />
+      <entry key="S30" value="35.02111351256806" />
+      <entry key="S60" value="48.47106505694402" />
+      <entry key="M2" value="59.03157276756917" />
+      <entry key="M5" value="68.08098033012165" />
+      <entry key="M10" value="76.36624320545987" />
+      <entry key="M15" value="90.19421219716514" />
+      <entry key="M30" value="158.4258467277378" />
+      <entry key="H1" value="298.02560902310995" />
+      <entry key="H2" value="526.4158352857083" />
+      <entry key="H4" value="867.5476211688228" />
+      <entry key="D1" value="1607.5474996842047" />
+      <entry key="W1" value="1824.0951491788205" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -173,6 +171,10 @@
       <workItem from="1795347586159" duration="2053000" />
       <workItem from="1795355894068" duration="5761000" />
       <workItem from="1795363136317" duration="6284000" />
+      <workItem from="1795373459310" duration="126000" />
+      <workItem from="1795463497830" duration="3644000" />
+      <workItem from="1795468050396" duration="92000" />
+      <workItem from="1795468292265" duration="3690000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -195,7 +197,14 @@
       <option name="presentableId" value="LOCAL−00003" />
       <updated>1795283416514</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL−00004" summary="Added first drafts of classes in library and models. Added base HTML file, tried and tested with a few bootstrap styling classes. Updated database script to check that check in cannot be later than check out.">
+      <option name="closed" value="true" />
+      <created>1795373569651</created>
+      <option name="number" value="LOCAL−00004" />
+      <option name="presentableId" value="LOCAL−00004" />
+      <updated>1795373569651</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -216,6 +225,7 @@
     <MESSAGE value="Added first base files and folders for the first backend-developer course exam" />
     <MESSAGE value="Added first draft of database-script + ER-diagram as png file (from the exam pdf)." />
     <MESSAGE value="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README" />
+    <MESSAGE value="Added first drafts of classes in library and models. Added base HTML file, tried and tested with a few bootstrap styling classes. Updated database script to check that check in cannot be later than check out." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added first drafts of classes in library and models. Added base HTML file, tried and tested with a few bootstrap styling classes. Updated database script to check that check in cannot be later than check out." />
   </component>
 </project>

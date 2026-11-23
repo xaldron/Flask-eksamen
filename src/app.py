@@ -4,6 +4,8 @@ import os
 from flask import Flask, render_template
 from dotenv import load_dotenv
 
+from library import StayRepository, Database
+
 # Load environment variables and create the Flask application.
 load_dotenv()
 app = Flask(__name__)
@@ -16,10 +18,16 @@ DATABASE_CONFIG: dict = {
     "password": os.getenv("DB_PASSWORD", ""),
     "database": os.getenv("DB_NAME", ""),
 }
+
+stay_repository = StayRepository(Database(DATABASE_CONFIG))
 @app.get("/")
 def index():
-    return render_template("stays.html")
+    return render_template("base.html")
 
+@app.get("/stays")
+def stays():
+    stays = stay_repository.get_stays()
+    return render_template("stays.html", stays=stays)
 
 if __name__ == "__main__":
     app.run(debug=True)
