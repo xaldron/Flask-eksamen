@@ -12,11 +12,13 @@
         <table class="table theme-inverse table-bordered">
             <thead>
             <tr class="theme-inverse">
+                <th scope="col">#</th>
                 <th scope="col">Innsjekk:</th>
                 <th scope="col">Utsjekk:</th>
                 <th scope="col">Navn på dyr:</th>
                 <th scope="col">Navn på eier:</th>
                 <th scope="col">Rom:</th>
+                <th scope="col">Endre/slette:</th>
             </tr>
             </thead>
         <tbody>
@@ -27,6 +29,12 @@
                     <td class="theme-inverse">{{ stay[2] }}</td>
                     <td class="theme-inverse">{{ stay[3] }}</td>
                     <td class="theme-inverse">{{ stay[4] }}</td>
+                    <td class="theme-inverse">{{ stay[5] }}</td>
+                    <td class="theme-inverse">
+                        <form method="post" action="/delete/{{ stay[0] }}">
+                            <button type="submit">Fjern opphold</button>
+                        </form>
+                    </td>
                 </tr>
             {% endfor %}
         </tbody>

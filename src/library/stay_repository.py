@@ -8,7 +8,8 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                    '''
-        SELECT stays.check_in,
+        SELECT stays.stay_id,
+               stays.check_in,
                stays.check_out,
                pets.name AS pet_name,
                owners.name AS owner_name,
@@ -21,3 +22,15 @@ class StayRepository:
        '''
                 )
                 return [x for x in cursor.fetchall()]
+
+
+    def delete_stay(self, stay_id):
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+                    '''
+                DELETE FROM stays
+                    WHERE stay_id = %s ''',
+                    (stay_id,),
+                )
+            connection.commit()

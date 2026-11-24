@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added connection and database class. Added first database function and added first route to page displaying the stay information from that method.">
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="added some bootstrap styling to stays.html">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/library/stay_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/stay_repository.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/templates/stays.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -51,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0054888289562454" />
-      <entry key="MS500" value="1.43520447290302" />
-      <entry key="S2" value="3.2232319115803536" />
-      <entry key="S5" value="5.923849148811774" />
-      <entry key="S10" value="7.897516118055983" />
-      <entry key="S30" value="12.032601883465299" />
-      <entry key="S60" value="22.61628807667444" />
-      <entry key="M2" value="40.34922154870524" />
-      <entry key="M5" value="62.565551205887246" />
-      <entry key="M10" value="77.16687125072532" />
-      <entry key="M15" value="91.88546299525476" />
-      <entry key="M30" value="154.4877392279875" />
-      <entry key="H1" value="280.28445131644196" />
-      <entry key="H2" value="487.3161059438751" />
-      <entry key="H4" value="797.1528485555834" />
-      <entry key="D1" value="1467.9335146697983" />
-      <entry key="W1" value="1663.9008311956281" />
+      <entry key="MS100" value="1.013720538834398" />
+      <entry key="MS500" value="1.935603781264092" />
+      <entry key="S2" value="4.414707858935776" />
+      <entry key="S5" value="7.048977201035089" />
+      <entry key="S10" value="10.691090509127747" />
+      <entry key="S30" value="18.015668022843727" />
+      <entry key="S60" value="21.48032812612899" />
+      <entry key="M2" value="24.02502137009549" />
+      <entry key="M5" value="33.60998411823734" />
+      <entry key="M10" value="58.22427670602669" />
+      <entry key="M15" value="83.31084499725894" />
+      <entry key="M30" value="154.9285889442916" />
+      <entry key="H1" value="289.11448492106" />
+      <entry key="H2" value="515.8417133668864" />
+      <entry key="H4" value="855.2990547502602" />
+      <entry key="D1" value="1626.7704624997011" />
+      <entry key="W1" value="1861.3819300598477" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.7983980697233417E-146" />
-      <entry key="S10" value="1.755969220430608E-73" />
-      <entry key="S30" value="8.71345605776936E-25" />
-      <entry key="S60" value="1.3169363596064075E-12" />
-      <entry key="M2" value="1.6545840830945562E-6" />
-      <entry key="M5" value="0.01018823205032014" />
-      <entry key="M10" value="0.3092449951807088" />
-      <entry key="M15" value="1.3113922757833458" />
-      <entry key="M30" value="7.592510078794445" />
-      <entry key="H1" value="21.506945731258757" />
-      <entry key="H2" value="43.41427738328653" />
-      <entry key="H4" value="75.61238083751776" />
-      <entry key="D1" value="148.11203521116224" />
-      <entry key="W1" value="169.95023046676206" />
+      <entry key="MS500" value="1.9844110519851488E-157" />
+      <entry key="S2" value="6.674333589087002E-40" />
+      <entry key="S5" value="2.1367965002897323E-16" />
+      <entry key="S10" value="1.4617785400975512E-8" />
+      <entry key="S30" value="0.0024450844327992124" />
+      <entry key="S60" value="0.04944811343651944" />
+      <entry key="M2" value="0.22358330340815755" />
+      <entry key="M5" value="0.7822492519182133" />
+      <entry key="M10" value="2.4323903993452554" />
+      <entry key="M15" value="4.331929477904259" />
+      <entry key="M30" value="9.964661369297081" />
+      <entry key="H1" value="22.122670623700074" />
+      <entry key="H2" value="44.31260430595788" />
+      <entry key="H4" value="78.57130978439294" />
+      <entry key="D1" value="160.45106993360483" />
+      <entry key="W1" value="186.18227387770528" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.006017784504101047" />
-      <entry key="MS500" value="0.6295049894501084" />
-      <entry key="S2" value="2.8844115317605903" />
-      <entry key="S5" value="5.770004639615758" />
-      <entry key="S10" value="7.816915835883501" />
-      <entry key="S30" value="12.003752213348182" />
-      <entry key="S60" value="22.597586407051583" />
-      <entry key="M2" value="40.33339916284307" />
-      <entry key="M5" value="62.56377073414732" />
-      <entry key="M10" value="77.47876282660997" />
-      <entry key="M15" value="93.24087294629348" />
-      <entry key="M30" value="162.29812365066905" />
-      <entry key="H1" value="302.2544270259042" />
-      <entry key="H2" value="531.4056962979733" />
-      <entry key="H4" value="873.5827820516826" />
-      <entry key="D1" value="1617.0109366814943" />
-      <entry key="W1" value="1834.845977632579" />
+      <entry key="MS100" value="0.9792810309557555" />
+      <entry key="MS500" value="1.923305280107546" />
+      <entry key="S2" value="4.403940026183703" />
+      <entry key="S5" value="7.006649499667998" />
+      <entry key="S10" value="10.62360411968711" />
+      <entry key="S30" value="17.965189258037405" />
+      <entry key="S60" value="21.496261966728405" />
+      <entry key="M2" value="24.22834017786177" />
+      <entry key="M5" value="34.37843329530636" />
+      <entry key="M10" value="60.6407051357179" />
+      <entry key="M15" value="87.62783922391786" />
+      <entry key="M30" value="164.9286300017133" />
+      <entry key="H1" value="311.45067066053986" />
+      <entry key="H2" value="560.6180987910127" />
+      <entry key="H4" value="934.5490956214146" />
+      <entry key="D1" value="1788.1576199835592" />
+      <entry key="W1" value="2048.5547533349472" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -169,7 +171,8 @@
       <workItem from="1795373459310" duration="126000" />
       <workItem from="1795463497830" duration="3644000" />
       <workItem from="1795468050396" duration="92000" />
-      <workItem from="1795468292265" duration="3809000" />
+      <workItem from="1795468292265" duration="3820000" />
+      <workItem from="1795524814495" duration="3750000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -206,7 +209,14 @@
       <option name="presentableId" value="LOCAL−00005" />
       <updated>1795471990396</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL−00006" summary="added some bootstrap styling to stays.html">
+      <option name="closed" value="true" />
+      <created>1795472109474</created>
+      <option name="number" value="LOCAL−00006" />
+      <option name="presentableId" value="LOCAL−00006" />
+      <updated>1795472109474</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -229,6 +239,17 @@
     <MESSAGE value="Added second draft/completed database script with example data. Added draft explanations and AI-documentation in README" />
     <MESSAGE value="Added first drafts of classes in library and models. Added base HTML file, tried and tested with a few bootstrap styling classes. Updated database script to check that check in cannot be later than check out." />
     <MESSAGE value="Added connection and database class. Added first database function and added first route to page displaying the stay information from that method." />
-    <option name="LAST_COMMIT_MESSAGE" value="Added connection and database class. Added first database function and added first route to page displaying the stay information from that method." />
+    <MESSAGE value="added some bootstrap styling to stays.html" />
+    <option name="LAST_COMMIT_MESSAGE" value="added some bootstrap styling to stays.html" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/library/stay_repository.py</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
