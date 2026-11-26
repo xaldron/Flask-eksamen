@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Hjem{% endblock %}
+
+{% block content %}
+
+{% for message in get_flashed_messages() %}
+<h3> {{ message }} </h3>
+
+{% endfor %}
+<br>
+<h4><a href="/stays">Tilbake til oversikten</a></h4>
+
+
+{% endblock %}

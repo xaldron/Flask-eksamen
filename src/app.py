@@ -1,7 +1,7 @@
 # Import libraries and dependencies
 import os
 
-from flask import Flask, render_template, redirect
+from flask import Flask, render_template, redirect, flash
 from dotenv import load_dotenv
 
 from library import StayRepository, Database
@@ -10,7 +10,11 @@ from library import StayRepository, Database
 load_dotenv()
 app = Flask(__name__)
 
+# Allow urls to end without \slash
 app.url_map.strict_slashes = False
+
+# Allow Flask built-in flash messanger to send messages through redirects
+app.secret_key = os.getenv("SECRET_KEY", "dev")
 
 # Configure the database connection
 DATABASE_CONFIG: dict = {
@@ -26,6 +30,10 @@ stay_repository = StayRepository(Database(DATABASE_CONFIG))
 def index():
     return render_template("base.html")
 
+@app.get("/feedback")
+def feedback():
+    return render_template("feedback.html")
+
 @app.get("/stays")
 def stays():
     stays = stay_repository.get_stays()
@@ -34,7 +42,10 @@ def stays():
 @app.post("/delete/<int:stay_id>")
 def remove_stay(stay_id: int):
     stay_repository.delete_stay(stay_id)
-    return redirect("/stays", code=303)
+
+    # ref line 14: Allow message to confirm the stay was succesfully deleted when redirected to /feedback page
+    flash("Slettingen var vellykket.")
+    return redirect("/feedback", code=303)
 
 
 if __name__ == "__main__":

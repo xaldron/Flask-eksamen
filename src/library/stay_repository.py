@@ -2,6 +2,8 @@ class StayRepository:
     def __init__(self, database):
         self.database = database
 
+# get methods:
+
 
     def get_stays(self):
         with self.database.connect() as connection:
@@ -24,6 +26,24 @@ class StayRepository:
                 return [x for x in cursor.fetchall()]
 
 
+#TODO Legge til metode for å hente ut rom id og rom-nr
+
+
+    def get_pets(self):
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+        '''
+        SELECT pets.pet_id, pets.name, owners.name
+        FROM pets
+        JOIN owners ON pets.owner_id = owners.owner_id
+        '''
+                )
+        return cursor.fetchall()
+
+# CRUD methods:
+
+
     def delete_stay(self, stay_id):
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
@@ -34,3 +54,4 @@ class StayRepository:
                     (stay_id,),
                 )
             connection.commit()
+

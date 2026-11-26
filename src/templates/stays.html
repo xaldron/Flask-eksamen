@@ -4,9 +4,6 @@
 
 {% block content %}
     <h2>Liste over opphold</h2>
-    <p>
-        Tentativ liste over opphold
-    </p>
 
     {% if stays %}
         <table class="table theme-inverse table-bordered">
@@ -21,7 +18,7 @@
                 <th scope="col">Endre/slette:</th>
             </tr>
             </thead>
-        <tbody>
+        <tbody class>
             {% for stay in stays %}
                 <tr>
                     <td class="theme-inverse">{{ stay[0] }}</td>
@@ -34,7 +31,9 @@
                         <form method="post" action="/delete/{{ stay[0] }}">
                             <button type="submit">Fjern opphold</button>
                         </form>
+                            <button type="submit">Endre opphold</button>
                     </td>
+
                 </tr>
             {% endfor %}
         </tbody>

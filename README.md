@@ -1,8 +1,11 @@
 KI-dokumentasjon:
 
+Brukt KI til å lage en trinnvis plan for skriving av applikasjonen (uten å gi noe ferdig kode)
+
 Forbedringer:
 - CHECK constraint på daily_rate for å unngå negativ prissetting. 
 - CHECK constraint på check_out og check_in for å unngå at innsjekk er senere enn utsjekk.
+- FLASH-message i CRUD-metodene. KI lærte meg at Flask har en innebygd metode for å vise en melding ved redirect, da jeg ikke fikk det til på måten jeg forsøkte først (legge inn message="relevant tilbakemnelding til brukeren her" som parameter i redirect())
 
 
 Oppgave 1:
