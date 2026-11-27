@@ -19,3 +19,16 @@ pets og rooms fra flask-applikasjonen ville jeg nok vurdert det annerledes.
 
 Ellers har jeg fulgt diagrammet og hvilke nøkler som refererer til hvilke tabeller i database-scriptet, slik at det alltid oppretter tabeller
 som blir referert til i en annen tabell først. 
+
+
+
+
+
+tester:
+
+| funksjon/metode  | Type test  | Inndata  | Forventet resultat   | Faktisk resultat   |
+|---|---|---|---|---|
+| delete_stay  | Gyldig  | stay_id  | opphold slettes fra stays i databasen og vises ikke lenger i listen over opphold i applikasjon eller i database.   | Som forventet. Kontrollsjekket med spørring opp mot databasen.   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |

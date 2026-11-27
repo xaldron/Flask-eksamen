@@ -1,7 +1,7 @@
 # Import libraries and dependencies
 import os
 
-from flask import Flask, render_template, redirect, flash
+from flask import Flask, render_template, redirect, flash, request
 from dotenv import load_dotenv
 
 from library import StayRepository, Database
@@ -38,6 +38,11 @@ def feedback():
 def stays():
     stays = stay_repository.get_stays()
     return render_template("stays.html", stays=stays)
+
+@app.route("/stays/add", methods=["GET", "POST"])
+def stay_form():
+    if request.method == "GET":
+        return render_template("stay_form.html", pets=stay_repository.get_pets(), rooms=stay_repository.get_rooms())
 
 @app.post("/delete/<int:stay_id>")
 def remove_stay(stay_id: int):

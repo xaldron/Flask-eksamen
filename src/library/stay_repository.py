@@ -1,11 +1,14 @@
+# Class that takes in database connection object to easily connect to the database in the methods belonging to this class.
 class StayRepository:
+    '''Takes inn database class object to use as connection in this class methods. '''
     def __init__(self, database):
         self.database = database
 
 # get methods:
 
-
+    # Query to get all stays from stays table with join on pet, room and owner id's.
     def get_stays(self):
+        '''Display stay id, check in, check out, pet name, owner name and room number, ordered by check in/out dates in ascending order.'''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -23,12 +26,22 @@ class StayRepository:
         ORDER BY check_in ASC, check_out ASC;
        '''
                 )
-                return [x for x in cursor.fetchall()]
+                return cursor.fetchall()
 
+    # Query to get all room id's and number from rooms table
+    def get_rooms(self):
+        '''Display room id's and corresponding room number from rooms table.'''
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+                    '''
+            SELECT room_id, rooms.room_number
+            FROM rooms
+                    '''
+                )
+                return cursor.fetchall()
 
-#TODO Legge til metode for å hente ut rom id og rom-nr
-
-
+    # Query to get all pet id's, name and owner name with JOIN on pet and owner ID.
     def get_pets(self):
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
@@ -43,7 +56,21 @@ class StayRepository:
 
 # CRUD methods:
 
+    # Takes in stay class object to insert its values into the stay database table
+    def add_stay(self, stay):
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+                    '''
+            INSERT INTO stays (pet_id, room_id, check_in, check_out)
+            VALUES (%s, %s, %s, %s)
+                    '''
+                , stay)
+            connection.commit()
 
+
+
+    # Takes in stay_id as parameter and deletes that stay from stays table
     def delete_stay(self, stay_id):
         with self.database.connect() as connection:
             with connection.cursor() as cursor:

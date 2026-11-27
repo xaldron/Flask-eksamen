@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Hjem{% endblock %}
+{% block title %}Opphold{% endblock %}
 
 {% block content %}
     <h2>Liste over opphold</h2>
@@ -31,7 +31,7 @@
                         <form method="post" action="/delete/{{ stay[0] }}">
                             <button type="submit">Fjern opphold</button>
                         </form>
-                            <button type="submit">Endre opphold</button>
+                            <button type="submit"><a href="stays.html">Endre opphold</a></button>
                     </td>
 
                 </tr>
