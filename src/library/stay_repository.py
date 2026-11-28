@@ -62,7 +62,7 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                     '''
-            INSERT INTO stays (pet_id, room_id, check_in, check_out)
+            INSERT INTO stays (stay.pet_id, stay.room_id, stay.check_in, stay.check_out)
             VALUES (%s, %s, %s, %s)
                     '''
                 , stay)

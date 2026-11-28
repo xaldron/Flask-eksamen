@@ -5,6 +5,7 @@ from flask import Flask, render_template, redirect, flash, request
 from dotenv import load_dotenv
 
 from library import StayRepository, Database
+from library.models import Stay
 
 # Load environment variables and create the Flask application.
 load_dotenv()
@@ -43,6 +44,18 @@ def stays():
 def stay_form():
     if request.method == "GET":
         return render_template("stay_form.html", pets=stay_repository.get_pets(), rooms=stay_repository.get_rooms())
+
+    form = request.form
+    try:
+        new_stay = Stay.validate_dates(form.get(("date", "date")))
+    except ValueError as e:
+        flash(f"Noe gikk galt: {e}") # Temporary error feedback. #TODO update to more clear feedback message
+        return redirect("/feedback", 303)
+    stay_repository.add_stay(new_stay)
+    return redirect("/stays", code=303)
+
+
+
 
 @app.post("/delete/<int:stay_id>")
 def remove_stay(stay_id: int):

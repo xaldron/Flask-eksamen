@@ -14,5 +14,6 @@ class Stay:
         check_out = date.fromisoformat(check_out_str)
         if check_out <= check_in:
             raise ValueError("Utsjekk må vere etter innsjekk.")
+
         return check_in, check_out
-    #TODO legge til flere valideringer her i samme metode for stay og pet id + navn
+    #TODO legge til flere valideringer her i samme metode for stay og pet id + navn?
