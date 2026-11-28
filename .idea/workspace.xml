@@ -4,14 +4,15 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="added method to add stay in stay_repository. Added html stay_form to handle the data and started the route function for the method and form. Work in progress, not finished. Added first out of four test results in readme (delete method)">
-      <change beforePath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" afterDir="false" />
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added some more progress to the add stay method, form, html and route. (Not finished)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/library/models/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/models/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/library/models/stay.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/models/stay.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/library/stay_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/stay_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/templates/base.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/base.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/templates/stay_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stay_form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/templates/stays.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,61 +57,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000002447940631" />
-      <entry key="MS500" value="1.075467536967906" />
-      <entry key="S2" value="1.5244871633811523" />
-      <entry key="S5" value="1.9541528142918683" />
-      <entry key="S10" value="3.5904545861845882" />
-      <entry key="S30" value="13.605910878304629" />
-      <entry key="S60" value="26.2014724247234" />
-      <entry key="M2" value="45.14106375088262" />
-      <entry key="M5" value="80.4893007832368" />
-      <entry key="M10" value="109.08780108491604" />
-      <entry key="M15" value="130.77693362950654" />
-      <entry key="M30" value="215.7142959124205" />
-      <entry key="H1" value="421.4666053732744" />
-      <entry key="H2" value="778.8540076299219" />
-      <entry key="H4" value="1284.3979768232157" />
-      <entry key="D1" value="2508.7106669704826" />
-      <entry key="W1" value="2916.3567527964306" />
+      <entry key="MS100" value="1.882702996290655" />
+      <entry key="MS500" value="1.9753554615276419" />
+      <entry key="S2" value="1.9937817857387024" />
+      <entry key="S5" value="2.001101222801781" />
+      <entry key="S10" value="2.0710333336273834" />
+      <entry key="S30" value="2.960935969454759" />
+      <entry key="S60" value="5.904772319064181" />
+      <entry key="M2" value="17.861876366174034" />
+      <entry key="M5" value="59.05131871471209" />
+      <entry key="M10" value="102.02807599451289" />
+      <entry key="M15" value="126.80779500115565" />
+      <entry key="M30" value="165.4694577248123" />
+      <entry key="H1" value="230.82589997325968" />
+      <entry key="H2" value="449.3677158812358" />
+      <entry key="H4" value="936.5398248617705" />
+      <entry key="D1" value="2527.4908570016555" />
+      <entry key="W1" value="3140.4580120254004" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.1385946788912035E-66" />
-      <entry key="S2" value="3.266572393741858E-17" />
-      <entry key="S5" value="2.5447019112635787E-7" />
-      <entry key="S10" value="5.044747187012607E-4" />
-      <entry key="S30" value="0.08287447867560263" />
-      <entry key="S60" value="0.3813683931628261" />
-      <entry key="M2" value="1.367108972321188" />
-      <entry key="M5" value="4.691702686797305" />
-      <entry key="M10" value="8.02610958057705" />
-      <entry key="M15" value="10.28222752410095" />
-      <entry key="M30" value="16.561831083913972" />
-      <entry key="H1" value="28.733852952782367" />
-      <entry key="H2" value="51.429077887581634" />
-      <entry key="H4" value="90.13431921508773" />
-      <entry key="D1" value="201.9960575676334" />
-      <entry key="W1" value="242.22680636010233" />
+      <entry key="MS500" value="7.863267776139951E-179" />
+      <entry key="S2" value="2.977835934281805E-45" />
+      <entry key="S5" value="1.547249341531274E-18" />
+      <entry key="S10" value="1.243884778237628E-9" />
+      <entry key="S30" value="0.0010754578264763736" />
+      <entry key="S60" value="0.032794173666619096" />
+      <entry key="M2" value="0.18109161972846227" />
+      <entry key="M5" value="0.5052337996443161" />
+      <entry key="M10" value="0.7302092231922909" />
+      <entry key="M15" value="0.8697366654490422" />
+      <entry key="M30" value="1.2874239973652164" />
+      <entry key="H1" value="3.9615661208384174" />
+      <entry key="H2" value="16.854521641046833" />
+      <entry key="H4" value="50.774511313749684" />
+      <entry key="D1" value="184.41824450453842" />
+      <entry key="W1" value="240.72589096731835" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8467471804584927" />
-      <entry key="MS500" value="1.03877201543917" />
-      <entry key="S2" value="1.5091667222273728" />
-      <entry key="S5" value="1.946546717429929" />
-      <entry key="S10" value="3.5855308981422254" />
-      <entry key="S30" value="13.673582202871852" />
-      <entry key="S60" value="26.557933138391512" />
-      <entry key="M2" value="46.47220813026682" />
-      <entry key="M5" value="85.13021194359898" />
-      <entry key="M10" value="117.06624192883957" />
-      <entry key="M15" value="141.0162569674416" />
-      <entry key="M30" value="232.24011852309278" />
-      <entry key="H1" value="450.19034952630756" />
-      <entry key="H2" value="830.4029337420267" />
-      <entry key="H4" value="1374.8936856199998" />
-      <entry key="D1" value="2711.551874897982" />
-      <entry key="W1" value="3159.5597980353864" />
+      <entry key="MS100" value="1.2030034962057226" />
+      <entry key="MS500" value="1.7623850754370949" />
+      <entry key="S2" value="1.9353537875870808" />
+      <entry key="S5" value="1.9772795808972776" />
+      <entry key="S10" value="2.059004942526788" />
+      <entry key="S30" value="2.956232138814822" />
+      <entry key="S60" value="5.923538881588178" />
+      <entry key="M2" value="18.014283196400434" />
+      <entry key="M5" value="59.52453340250515" />
+      <entry key="M10" value="102.73288949021965" />
+      <entry key="M15" value="127.65666887203756" />
+      <entry key="M30" value="166.74271306243554" />
+      <entry key="H1" value="234.77800347292705" />
+      <entry key="H2" value="466.2526104858125" />
+      <entry key="H4" value="987.5078478598858" />
+      <entry key="D1" value="2712.671969141898" />
+      <entry key="W1" value="3382.1459779132583" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -179,7 +180,7 @@
       <workItem from="1795645196205" duration="527000" />
       <workItem from="1795712767086" duration="5294000" />
       <workItem from="1795784715005" duration="3728000" />
-      <workItem from="1795887976025" duration="3249000" />
+      <workItem from="1795887976025" duration="8013000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -244,7 +245,14 @@
       <option name="presentableId" value="LOCAL−00009" />
       <updated>1795788442480</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL−00010" summary="Added some more progress to the add stay method, form, html and route. (Not finished)">
+      <option name="closed" value="true" />
+      <created>1795892262622</created>
+      <option name="number" value="LOCAL−00010" />
+      <option name="presentableId" value="LOCAL−00010" />
+      <updated>1795892262622</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -271,7 +279,8 @@
     <MESSAGE value="Added delete method to stay_repository, app and stays.html. Tested if it is working." />
     <MESSAGE value="Fixed som bootstrap styling elements. Added a feedback page with a feedback message when user deletes a stay. Started writing some of the methods needed for adding a stay in the application. Updated drafts in readme" />
     <MESSAGE value="added method to add stay in stay_repository. Added html stay_form to handle the data and started the route function for the method and form. Work in progress, not finished. Added first out of four test results in readme (delete method)" />
-    <option name="LAST_COMMIT_MESSAGE" value="added method to add stay in stay_repository. Added html stay_form to handle the data and started the route function for the method and form. Work in progress, not finished. Added first out of four test results in readme (delete method)" />
+    <MESSAGE value="Added some more progress to the add stay method, form, html and route. (Not finished)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added some more progress to the add stay method, form, html and route. (Not finished)" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

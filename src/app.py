@@ -43,14 +43,18 @@ def stays():
 @app.route("/stays/add", methods=["GET", "POST"])
 def stay_form():
     if request.method == "GET":
-        return render_template("stay_form.html", pets=stay_repository.get_pets(), rooms=stay_repository.get_rooms())
+        pets = stay_repository.get_pets()
+        rooms = stay_repository.get_rooms()
+
+        return render_template("stay_form.html", pets=pets, rooms=rooms)
 
     form = request.form
     try:
-        new_stay = Stay.validate_dates(form.get(("date", "date")))
+        new_stay = Stay(form.get("pet_id", "room_id", "check_in", "check_out"))
     except ValueError as e:
         flash(f"Noe gikk galt: {e}") # Temporary error feedback. #TODO update to more clear feedback message
         return redirect("/feedback", 303)
+
     stay_repository.add_stay(new_stay)
     return redirect("/stays", code=303)
 

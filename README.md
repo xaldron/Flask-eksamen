@@ -2,6 +2,9 @@ KI-dokumentasjon:
 
 Brukt KI til å lage en trinnvis plan for skriving av applikasjonen (uten å gi noe ferdig kode)
 
+Feil/delvis feil: 
+- KI mente jeg ikke burde ha lenke(<a>) inni button for da ville den registrere det som en submit i skjema. Jeg påpekte at button ligger utenfor skjemaet, og den ga meg rett i det. Påpekte deretter brukervennlighet som annen grunn til å ikke legge lenke inni button som er et bedre poeng. Indirekte forbedring ved å legge det til bootstrap class i stedet. 
+
 Forbedringer:
 - CHECK constraint på daily_rate for å unngå negativ prissetting. 
 - CHECK constraint på check_out og check_in for å unngå at innsjekk er senere enn utsjekk.

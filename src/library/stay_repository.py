@@ -16,8 +16,8 @@ class StayRepository:
         SELECT stays.stay_id,
                stays.check_in,
                stays.check_out,
-               pets.name AS pet_name,
-               owners.name AS owner_name,
+               pets.name,
+               owners.name,
                rooms.room_number
         FROM stays
         JOIN pets ON stays.pet_id = pets.pet_id
@@ -52,7 +52,7 @@ class StayRepository:
         JOIN owners ON pets.owner_id = owners.owner_id
         '''
                 )
-        return cursor.fetchall()
+                return cursor.fetchall()
 
 # CRUD methods:
 

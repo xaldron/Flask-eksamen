@@ -5,14 +5,18 @@
 {% block content %}
 
 <form method="POST" action="/stays/add">
-        <select>{{ pets }}</select>
-        <select>{{ rooms }}</select>
+        <label for="pet_id">Dyr:</label>
+        <select id="pet_id" name="pet_id" required>
+                {% for pet in pets %}
+                        <option value="{{ pet[0] }}">{{ pet[1] }}</option>
+                {% endfor %}
+        </select>
+        <select>{{ room_id }}</select>
         <select type="date">{{ check_in }}</select>
         <select type="date">{{ check_out }}</select>
         <br>
         <button type="submit">Lagre</button>
-        <button type="submit"><a href="stays.html"></a>a>Avbryt</button>
 </form>
-
+<button type="submit"><a href="/stays">Avbryt</a></button>
 
 {% endblock %}
