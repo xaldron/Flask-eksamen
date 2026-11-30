@@ -4,19 +4,27 @@
 
 {% block content %}
 
-<form method="POST" action="/stays/add">
-        <label for="pet_id">Dyr:</label>
-        <select id="pet_id" name="pet_id" required>
+<form method="POST" action="/stays/add" class="p-3 bg-body fg-body" data-bs-theme="dark">
+        <label class="form-label" for="pet_id" >Dyr:</label>
+        <select class="form-control mb-3" id="pet_id" name="pet_id" required>
                 {% for pet in pets %}
-                        <option value="{{ pet[0] }}">{{ pet[1] }}</option>
+                        <option value="{{ pet[0] }}">{{ pet[1] }} ({{ pet[2] }}). Eier: {{ pet[3] }}</option>
                 {% endfor %}
         </select>
-        <select>{{ room_id }}</select>
-        <select type="date">{{ check_in }}</select>
-        <select type="date">{{ check_out }}</select>
+        <label class="form-label" for="room_id">Rom:</label>
+        <select class="form-control mb-3" id="room_id" name="room_id" required>
+                {% for room in rooms %}
+                        <option value="{{ room[0] }}">{{ room[1] }}</option>
+                {% endfor %}
+        </select>
+        <label class="form-label" for="check_in">Dato for innsjekk:</label>
+        <input class="form-control mb-3" id="check_in" name="check_in" type="date" required>
+        <label class="form-label" for="check_out">Dato for utsjekk:</label>
+        <input class="form-control mb-3" id="check_out" name="check_out" type="date" required>
         <br>
-        <button type="submit">Lagre</button>
+        <button type="submit" class="btn bg-black">Lagre</button>
+        <a href="/stays" class="btn bg-black">Avbryt</a>
 </form>
-<button type="submit"><a href="/stays">Avbryt</a></button>
+
 
 {% endblock %}

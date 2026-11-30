@@ -29,9 +29,9 @@
                     <td class="theme-inverse">{{ stay[5] }}</td>
                     <td class="theme-inverse">
                         <form method="post" action="/delete/{{ stay[0] }}">
-                            <button type="submit">Fjern opphold</button>
+                            <button type="submit" class="btn bg-black">Fjern opphold</button>
                         </form>
-                            <button type="submit"><a href="\stays">Endre opphold</a></button>
+                            <a href="\stays" class="btn bg-black">Endre opphold</a>
                     </td>
 
                 </tr>
@@ -41,5 +41,6 @@
     {% else %}
         <p>Ingen opphold er regisrert</p>
     {% endif %}
+<a href="/stays/add" class="btn bg-black">Legg til nytt opphold</a>
 
 {% endblock %}

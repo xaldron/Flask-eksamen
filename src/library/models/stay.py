@@ -4,8 +4,7 @@ class Stay:
     def __init__(self, pet_id, room_id, check_in, check_out):
         self.pet_id = int(pet_id)
         self.room_id = int(room_id)
-        self.check_in = check_in
-        self.check_out = check_out
+        self.check_in, self.check_out = Stay.validate_dates(check_in, check_out)
 
     @staticmethod
     def validate_dates(check_in_str, check_out_str):
@@ -15,4 +14,3 @@ class Stay:
             raise ValueError("Utsjekk må vere etter innsjekk.")
 
         return check_in, check_out
-    #TODO legge til flere valideringer her i samme metode for stay og pet id + navn?

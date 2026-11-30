@@ -50,9 +50,14 @@ def stay_form():
 
     form = request.form
     try:
-        new_stay = Stay(form.get("pet_id", "room_id", "check_in", "check_out"))
+        new_stay = Stay(
+            form.get("pet_id"),
+            form.get("room_id"),
+            form.get("check_in"),
+            form.get("check_out"),
+        )
     except ValueError as e:
-        flash(f"Noe gikk galt: {e}") # Temporary error feedback. #TODO update to more clear feedback message
+        flash(f"Noe gikk galt: {e}")
         return redirect("/feedback", 303)
 
     stay_repository.add_stay(new_stay)

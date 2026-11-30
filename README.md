@@ -4,12 +4,19 @@ Brukt KI til å lage en trinnvis plan for skriving av applikasjonen (uten å gi 
 
 Feil/delvis feil: 
 - KI mente jeg ikke burde ha lenke(<a>) inni button for da ville den registrere det som en submit i skjema. Jeg påpekte at button ligger utenfor skjemaet, og den ga meg rett i det. Påpekte deretter brukervennlighet som annen grunn til å ikke legge lenke inni button som er et bedre poeng. Indirekte forbedring ved å legge det til bootstrap class i stedet. 
+- I HTML syntaks i stay-form foreslo ikke KI at jeg skulle ha med navn på dyrets eier i nedtrekksmeny, selv om jeg har denne med i stay_repository metoden som legger til opphold/add_stay. (Senere også lagt til type dyr/sepcies.)
 
 Forbedringer:
 - CHECK constraint på daily_rate for å unngå negativ prissetting. 
 - CHECK constraint på check_out og check_in for å unngå at innsjekk er senere enn utsjekk.
 - FLASH-message i CRUD-metodene. KI lærte meg at Flask har en innebygd metode for å vise en melding ved redirect, da jeg ikke fikk det til på måten jeg forsøkte først (legge inn message="relevant tilbakemnelding til brukeren her" som parameter i redirect())
+- La Stay.__init__ selv kalle den statiske validate_dates metoden
 
+Feilsøking: 
+Hjelp til generell feilsøking der jeg ikke selv fant ut av feil via dokumentasjon, debug e.l.
+
+HTML:
+- Hjelp til HTML-syntaks og kodeblokker, der hvor jeg ikke kan så mye HTML. For eksempel i stay_form for hvordan legge til select-statement for å kunne velge blant de ulike dyrene som skal legges til nytt opphold
 
 Oppgave 1:
 Forklaring av diagrammet: 
@@ -32,6 +39,6 @@ tester:
 | funksjon/metode  | Type test  | Inndata  | Forventet resultat   | Faktisk resultat   |
 |---|---|---|---|---|
 | delete_stay  | Gyldig  | stay_id  | opphold slettes fra stays i databasen og vises ikke lenger i listen over opphold i applikasjon eller i database.   | Som forventet. Kontrollsjekket med spørring opp mot databasen.   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  add_stay | Ugyldig   | dato for innsjekk, senere enn utsjekk   | Enten at det fanges opp av error i app.py eller at appen kræsjer   | Appen kræsjer med mysql.connector.error uten redirect.   |
+|  add_stay | Gyldig   | dato for innsjekk, senere enn utsjekk   | Enten at det fanges opp av error i app.py eller at appen kræsjer  | Fanges opp av error i app.py denne gangen etter å rettet på kode. Videresendes til /feedback med relevant tilbakemelding på hva som gikk galt til bruker.    |
 |   |   |   |   |   |

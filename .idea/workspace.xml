@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added some more progress to the add stay method, form, html and route. (Not finished)">
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added some more progress to the add stay method, form, html and route. (Not finished). Added updated note on AI in README">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
@@ -36,6 +36,17 @@
       </list>
     </option>
   </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
@@ -57,61 +68,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.882702996290655" />
-      <entry key="MS500" value="1.9753554615276419" />
-      <entry key="S2" value="1.9937817857387024" />
-      <entry key="S5" value="2.001101222801781" />
-      <entry key="S10" value="2.0710333336273834" />
-      <entry key="S30" value="2.960935969454759" />
-      <entry key="S60" value="5.904772319064181" />
-      <entry key="M2" value="17.861876366174034" />
-      <entry key="M5" value="59.05131871471209" />
-      <entry key="M10" value="102.02807599451289" />
-      <entry key="M15" value="126.80779500115565" />
-      <entry key="M30" value="165.4694577248123" />
-      <entry key="H1" value="230.82589997325968" />
-      <entry key="H2" value="449.3677158812358" />
-      <entry key="H4" value="936.5398248617705" />
-      <entry key="D1" value="2527.4908570016555" />
-      <entry key="W1" value="3140.4580120254004" />
+      <entry key="MS100" value="1.3847020918896238" />
+      <entry key="MS500" value="2.187943866685555" />
+      <entry key="S2" value="5.920925894637839" />
+      <entry key="S5" value="12.536944370123729" />
+      <entry key="S10" value="20.34333390371856" />
+      <entry key="S30" value="38.49629832413567" />
+      <entry key="S60" value="52.7949508174864" />
+      <entry key="M2" value="66.25828920964175" />
+      <entry key="M5" value="82.44288030657226" />
+      <entry key="M10" value="106.01452055826256" />
+      <entry key="M15" value="132.13175348211047" />
+      <entry key="M30" value="210.0910033446358" />
+      <entry key="H1" value="336.809386456773" />
+      <entry key="H2" value="574.2384451336877" />
+      <entry key="H4" value="1062.1041607640236" />
+      <entry key="D1" value="2798.2455667201802" />
+      <entry key="W1" value="3509.15235377098" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.863267776139951E-179" />
-      <entry key="S2" value="2.977835934281805E-45" />
-      <entry key="S5" value="1.547249341531274E-18" />
-      <entry key="S10" value="1.243884778237628E-9" />
-      <entry key="S30" value="0.0010754578264763736" />
-      <entry key="S60" value="0.032794173666619096" />
-      <entry key="M2" value="0.18109161972846227" />
-      <entry key="M5" value="0.5052337996443161" />
-      <entry key="M10" value="0.7302092231922909" />
-      <entry key="M15" value="0.8697366654490422" />
-      <entry key="M30" value="1.2874239973652164" />
-      <entry key="H1" value="3.9615661208384174" />
-      <entry key="H2" value="16.854521641046833" />
-      <entry key="H4" value="50.774511313749684" />
-      <entry key="D1" value="184.41824450453842" />
-      <entry key="W1" value="240.72589096731835" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="5.75413394162389E-309" />
+      <entry key="S10" value="7.611961658151633E-155" />
+      <entry key="S30" value="4.8782351643578555E-52" />
+      <entry key="S60" value="2.9424163085048757E-26" />
+      <entry key="M2" value="2.7517059985436246E-13" />
+      <entry key="M5" value="2.113306044908644E-5" />
+      <entry key="M10" value="0.009901337392377054" />
+      <entry key="M15" value="0.07884641784764927" />
+      <entry key="M30" value="0.6657760090027123" />
+      <entry key="H1" value="2.778662677230222" />
+      <entry key="H2" value="12.197705285941476" />
+      <entry key="H4" value="41.81116076558226" />
+      <entry key="D1" value="180.10085058130753" />
+      <entry key="W1" value="243.15213924095772" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2030034962057226" />
-      <entry key="MS500" value="1.7623850754370949" />
-      <entry key="S2" value="1.9353537875870808" />
-      <entry key="S5" value="1.9772795808972776" />
-      <entry key="S10" value="2.059004942526788" />
-      <entry key="S30" value="2.956232138814822" />
-      <entry key="S60" value="5.923538881588178" />
-      <entry key="M2" value="18.014283196400434" />
-      <entry key="M5" value="59.52453340250515" />
-      <entry key="M10" value="102.73288949021965" />
-      <entry key="M15" value="127.65666887203756" />
-      <entry key="M30" value="166.74271306243554" />
-      <entry key="H1" value="234.77800347292705" />
-      <entry key="H2" value="466.2526104858125" />
-      <entry key="H4" value="987.5078478598858" />
-      <entry key="D1" value="2712.671969141898" />
-      <entry key="W1" value="3382.1459779132583" />
+      <entry key="MS100" value="1.346837363228575" />
+      <entry key="MS500" value="2.176049348306223" />
+      <entry key="S2" value="5.913184714626135" />
+      <entry key="S5" value="12.528828023171423" />
+      <entry key="S10" value="20.335018537838785" />
+      <entry key="S30" value="38.49019313886422" />
+      <entry key="S60" value="52.79079039298717" />
+      <entry key="M2" value="66.255685641252" />
+      <entry key="M5" value="82.44056229549054" />
+      <entry key="M10" value="106.02141240853946" />
+      <entry key="M15" value="132.2070285311918" />
+      <entry key="M30" value="210.75131520186727" />
+      <entry key="H1" value="339.5812533514061" />
+      <entry key="H2" value="586.451213919799" />
+      <entry key="H4" value="1104.0612897336807" />
+      <entry key="D1" value="2979.0752586212457" />
+      <entry key="W1" value="3753.26032966433" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -123,34 +134,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "editor.preferences.completion.popup",
+    "to.speed.mode.migration.done": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;DatabaseDriversLRU&quot;: [
-      &quot;mysql&quot;
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
     ]
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -180,7 +193,8 @@
       <workItem from="1795645196205" duration="527000" />
       <workItem from="1795712767086" duration="5294000" />
       <workItem from="1795784715005" duration="3728000" />
-      <workItem from="1795887976025" duration="8013000" />
+      <workItem from="1795887976025" duration="8057000" />
+      <workItem from="1796068173791" duration="5539000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -252,7 +266,14 @@
       <option name="presentableId" value="LOCAL−00010" />
       <updated>1795892262622</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL−00011" summary="Added some more progress to the add stay method, form, html and route. (Not finished). Added updated note on AI in README">
+      <option name="closed" value="true" />
+      <created>1795904886297</created>
+      <option name="number" value="LOCAL−00011" />
+      <option name="presentableId" value="LOCAL−00011" />
+      <updated>1795904886297</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -280,7 +301,8 @@
     <MESSAGE value="Fixed som bootstrap styling elements. Added a feedback page with a feedback message when user deletes a stay. Started writing some of the methods needed for adding a stay in the application. Updated drafts in readme" />
     <MESSAGE value="added method to add stay in stay_repository. Added html stay_form to handle the data and started the route function for the method and form. Work in progress, not finished. Added first out of four test results in readme (delete method)" />
     <MESSAGE value="Added some more progress to the add stay method, form, html and route. (Not finished)" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added some more progress to the add stay method, form, html and route. (Not finished)" />
+    <MESSAGE value="Added some more progress to the add stay method, form, html and route. (Not finished). Added updated note on AI in README" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added some more progress to the add stay method, form, html and route. (Not finished). Added updated note on AI in README" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

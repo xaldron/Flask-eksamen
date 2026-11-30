@@ -47,7 +47,7 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
         '''
-        SELECT pets.pet_id, pets.name, owners.name
+        SELECT pets.pet_id, pets.name, pets.species, owners.name
         FROM pets
         JOIN owners ON pets.owner_id = owners.owner_id
         '''
@@ -62,10 +62,10 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                     '''
-            INSERT INTO stays (stay.pet_id, stay.room_id, stay.check_in, stay.check_out)
+            INSERT INTO stays (pet_id, room_id, check_in, check_out)
             VALUES (%s, %s, %s, %s)
                     '''
-                , stay)
+                ,(stay.pet_id, stay.room_id, stay.check_in, stay.check_out))
             connection.commit()
 
 
