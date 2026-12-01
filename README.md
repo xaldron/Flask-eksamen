@@ -5,6 +5,8 @@ Brukt KI til å lage en trinnvis plan for skriving av applikasjonen (uten å gi 
 Feil/delvis feil: 
 - KI mente jeg ikke burde ha lenke(<a>) inni button for da ville den registrere det som en submit i skjema. Jeg påpekte at button ligger utenfor skjemaet, og den ga meg rett i det. Påpekte deretter brukervennlighet som annen grunn til å ikke legge lenke inni button som er et bedre poeng. Indirekte forbedring ved å legge det til bootstrap class i stedet. 
 - I HTML syntaks i stay-form foreslo ikke KI at jeg skulle ha med navn på dyrets eier i nedtrekksmeny, selv om jeg har denne med i stay_repository metoden som legger til opphold/add_stay. (Senere også lagt til type dyr/sepcies.)
+- KI ville at jeg skulle sjekke for (if not stay_id: return None) i get_stay metoden i stay_repository, i tilfelle brukeren ikke passerte inn en verdi. Jeg pekte på at dette fremsto unaturlig når jeg ikke har hatt behov for å gjøre det, for eksempel i delete_stay.KI korrigerte seg da, og var enig i at det ikke var nødvendig da andre deler av koden håndterer den biten uansett (f.eks routen i flask som treng ein heiltalsverdi for å gå videre og som sender feilmelding om ikkje.).
+- KI ville også at jeg skulle ha stay_id=None i Stay klassen som jeg mener ikke er nødvendig siden stay_id opprettes automatisk i databasen, og vi ikke skal gjøre manuelle endringer på det i denne appen. Databasespørringen endres ikke selv om vi ikke tar med stay_id som en verdi i Stay klassen. 
 
 Forbedringer:
 - CHECK constraint på daily_rate for å unngå negativ prissetting. 

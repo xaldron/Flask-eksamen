@@ -4,23 +4,26 @@
 
 {% block content %}
 
-<form method="POST" action="/stays/add" class="p-3 bg-body fg-body" data-bs-theme="dark">
+<h2>{% if stay %}Rediger opphold{% else %}Nytt opphold{% endif %}</h2>
+
+
+<form method="POST" action="{% if stay %}/stays/edit/{{ stay[0] }}{% else %}/stays/add{% endif %}" class="p-3 bg-body fg-body" data-bs-theme="dark">
         <label class="form-label" for="pet_id" >Dyr:</label>
         <select class="form-control mb-3" id="pet_id" name="pet_id" required>
                 {% for pet in pets %}
-                        <option value="{{ pet[0] }}">{{ pet[1] }} ({{ pet[2] }}). Eier: {{ pet[3] }}</option>
+                        <option value="{{ pet[0] }}" {% if stay and pet[0] == stay[1] %}selected{% endif %}>{{ pet[1] }} ({{ pet[2] }}). Eier: {{ pet[3] }}</option>
                 {% endfor %}
         </select>
         <label class="form-label" for="room_id">Rom:</label>
         <select class="form-control mb-3" id="room_id" name="room_id" required>
                 {% for room in rooms %}
-                        <option value="{{ room[0] }}">{{ room[1] }}</option>
+                        <option value="{{ room[0] }}" {% if stay and room[0] == stay[2] %}selected{% endif %}>{{ room[1] }}</option>
                 {% endfor %}
         </select>
         <label class="form-label" for="check_in">Dato for innsjekk:</label>
-        <input class="form-control mb-3" id="check_in" name="check_in" type="date" required>
+        <input class="form-control mb-3" id="check_in" name="check_in" type="date" value="{% if stay %}{{ stay[3] }}{% endif %}" required>
         <label class="form-label" for="check_out">Dato for utsjekk:</label>
-        <input class="form-control mb-3" id="check_out" name="check_out" type="date" required>
+        <input class="form-control mb-3" id="check_out" name="check_out" type="date" value="{% if stay %}{{ stay[4] }}{% endif %}" required>
         <br>
         <button type="submit" class="btn bg-black">Lagre</button>
         <a href="/stays" class="btn bg-black">Avbryt</a>

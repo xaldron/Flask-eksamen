@@ -12,19 +12,19 @@ class StayRepository:
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
-                   '''
-        SELECT stays.stay_id,
-               stays.check_in,
-               stays.check_out,
-               pets.name,
-               owners.name,
-               rooms.room_number
-        FROM stays
-        JOIN pets ON stays.pet_id = pets.pet_id
-        JOIN owners ON pets.owner_id = owners.owner_id
-        JOIN rooms ON stays.room_id = rooms.room_id
-        ORDER BY check_in ASC, check_out ASC;
-       '''
+                    '''
+                    SELECT stays.stay_id,
+                           stays.check_in,
+                           stays.check_out,
+                           pets.name,
+                           owners.name,
+                           rooms.room_number
+                    FROM stays
+                    JOIN pets ON stays.pet_id = pets.pet_id
+                    JOIN owners ON pets.owner_id = owners.owner_id
+                    JOIN rooms ON stays.room_id = rooms.room_id
+                    ORDER BY check_in ASC, check_out ASC;
+                    '''
                 )
                 return cursor.fetchall()
 
@@ -35,8 +35,8 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                     '''
-            SELECT room_id, rooms.room_number
-            FROM rooms
+                    SELECT room_id, rooms.room_number
+                    FROM rooms
                     '''
                 )
                 return cursor.fetchall()
@@ -46,13 +46,27 @@ class StayRepository:
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
-        '''
-        SELECT pets.pet_id, pets.name, pets.species, owners.name
-        FROM pets
-        JOIN owners ON pets.owner_id = owners.owner_id
-        '''
+                    '''
+                    SELECT pets.pet_id, pets.name, pets.species, owners.name
+                    FROM pets
+                    JOIN owners ON pets.owner_id = owners.owner_id
+                    '''
                 )
                 return cursor.fetchall()
+
+
+    def get_stay(self, stay_id):
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+                    '''
+                    SELECT *
+                    FROM stays
+                    WHERE stay_id = %s
+                    ''',
+                    (stay_id,)
+                )
+                return cursor.fetchone()
 
 # CRUD methods:
 
@@ -62,11 +76,26 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                     '''
-            INSERT INTO stays (pet_id, room_id, check_in, check_out)
-            VALUES (%s, %s, %s, %s)
+                    INSERT INTO stays (pet_id, room_id, check_in, check_out)
+                    VALUES (%s, %s, %s, %s)
                     '''
                 ,(stay.pet_id, stay.room_id, stay.check_in, stay.check_out))
             connection.commit()
+
+
+    def update_stay(self, stay_id, stay):
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                cursor.execute(
+                    '''
+                    UPDATE stays
+                    SET pet_id = %s, room_id = %s, check_in = %s, check_out = %s
+                    WHERE stay_id = %s 
+                    ''',
+                    (stay.pet_id, stay.room_id, stay.check_in, stay.check_out, stay_id),
+                )
+            connection.commit()
+
 
 
 
@@ -76,8 +105,9 @@ class StayRepository:
             with connection.cursor() as cursor:
                 cursor.execute(
                     '''
-                DELETE FROM stays
-                    WHERE stay_id = %s ''',
+                    DELETE FROM stays
+                    WHERE stay_id = %s 
+                    ''',
                     (stay_id,),
                 )
             connection.commit()
