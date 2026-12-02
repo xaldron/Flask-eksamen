@@ -4,7 +4,9 @@ class StayRepository:
     def __init__(self, database):
         self.database = database
 
+
 # get methods:
+
 
     # Query to get all stays from stays table with join on pet, room and owner id's.
     def get_stays(self):
@@ -28,6 +30,7 @@ class StayRepository:
                 )
                 return cursor.fetchall()
 
+
     # Query to get all room id's and number from rooms table
     def get_rooms(self):
         '''Display room id's and corresponding room number from rooms table.'''
@@ -40,6 +43,7 @@ class StayRepository:
                     '''
                 )
                 return cursor.fetchall()
+
 
     # Query to get all pet id's, name and owner name with JOIN on pet and owner ID.
     def get_pets(self):
@@ -55,6 +59,7 @@ class StayRepository:
                 return cursor.fetchall()
 
 
+    # Query to get all columns from a single stay
     def get_stay(self, stay_id):
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
@@ -68,7 +73,9 @@ class StayRepository:
                 )
                 return cursor.fetchone()
 
+
 # CRUD methods:
+
 
     # Takes in stay class object to insert its values into the stay database table
     def add_stay(self, stay):
@@ -83,6 +90,7 @@ class StayRepository:
             connection.commit()
 
 
+    # Takes in a stay_id and a Stay object which values are updated according to new params
     def update_stay(self, stay_id, stay):
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
@@ -95,8 +103,6 @@ class StayRepository:
                     (stay.pet_id, stay.room_id, stay.check_in, stay.check_out, stay_id),
                 )
             connection.commit()
-
-
 
 
     # Takes in stay_id as parameter and deletes that stay from stays table
@@ -112,3 +118,10 @@ class StayRepository:
                 )
             connection.commit()
 
+
+# Validation method(s):
+
+
+    # def room_check(self, stay_id: int):
+    #     with self.database.connect() as connection:
+    #         with connection.cursor() as cursor:

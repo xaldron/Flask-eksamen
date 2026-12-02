@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Finished method and static method, html-form and class to add new stay. Fixed error handling to add stay after testing. Seems to work as intended. Updated README">
-      <change beforePath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" afterDir="false" />
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Started writing methods and HTML/Jinja to edit stays in the app. Updated AI-documentation in readme">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/library/stay_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/library/stay_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/templates/stay_form.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stay_form.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/templates/stays.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/templates/stays.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,61 +64,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000584" />
-      <entry key="MS500" value="1.0022560269229561" />
-      <entry key="S2" value="1.2179395598842655" />
-      <entry key="S5" value="1.5436688217008696" />
-      <entry key="S10" value="1.7373390142280236" />
-      <entry key="S30" value="1.905966764473671" />
-      <entry key="S60" value="2.118826690312659" />
-      <entry key="M2" value="3.560374687927476" />
-      <entry key="M5" value="18.13678308159917" />
-      <entry key="M10" value="64.86232610050355" />
-      <entry key="M15" value="114.24652938314443" />
-      <entry key="M30" value="239.06562050563835" />
-      <entry key="H1" value="417.0654013171152" />
-      <entry key="H2" value="692.2365739912105" />
-      <entry key="H4" value="1200.4506813607982" />
-      <entry key="D1" value="3021.6462657635398" />
-      <entry key="W1" value="3783.9611343282304" />
+      <entry key="MS100" value="1.3242795303732886" />
+      <entry key="MS500" value="2.629730197412367" />
+      <entry key="S2" value="7.054686521918601" />
+      <entry key="S5" value="11.877038948703834" />
+      <entry key="S10" value="16.863290705636075" />
+      <entry key="S30" value="26.15467521161297" />
+      <entry key="S60" value="31.93548709701164" />
+      <entry key="M2" value="37.63608035311661" />
+      <entry key="M5" value="49.47796735284385" />
+      <entry key="M10" value="70.130261820032" />
+      <entry key="M15" value="90.87315211583511" />
+      <entry key="M30" value="164.62660998816852" />
+      <entry key="H1" value="328.03856930844375" />
+      <entry key="H2" value="620.3982070172121" />
+      <entry key="H4" value="1148.2452024231318" />
+      <entry key="D1" value="3096.5301643828934" />
+      <entry key="W1" value="3941.676015260308" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.1175592891089952E-162" />
-      <entry key="S5" value="1.6569455198062516E-65" />
-      <entry key="S10" value="4.070559568183455E-33" />
-      <entry key="S30" value="1.5968828441017634E-11" />
-      <entry key="S60" value="4.041093548605955E-6" />
-      <entry key="M2" value="0.002235068546832797" />
-      <entry key="M5" value="0.15792420879474725" />
-      <entry key="M10" value="1.0290522448272525" />
-      <entry key="M15" value="2.115356421679145" />
-      <entry key="M30" value="4.740058650189312" />
-      <entry key="H1" value="8.343463505962891" />
-      <entry key="H2" value="17.60217675710032" />
-      <entry key="H4" value="45.810986608750376" />
-      <entry key="D1" value="186.12285974539523" />
-      <entry key="W1" value="252.3863887897368" />
+      <entry key="S2" value="3.176703394537548E-236" />
+      <entry key="S5" value="6.321070977628722E-95" />
+      <entry key="S10" value="7.950632427998291E-48" />
+      <entry key="S30" value="2.0447208067407964E-16" />
+      <entry key="S60" value="1.6479156013030852E-8" />
+      <entry key="M2" value="1.8820517997643948E-4" />
+      <entry key="M5" value="0.07645370397151949" />
+      <entry key="M10" value="0.6589267408988337" />
+      <entry key="M15" value="1.4376896682008993" />
+      <entry key="M30" value="3.788040043469636" />
+      <entry key="H1" value="7.8594880314504865" />
+      <entry key="H2" value="16.753892564633762" />
+      <entry key="H4" value="42.941883435439244" />
+      <entry key="D1" value="185.90675346278852" />
+      <entry key="W1" value="257.1698128027254" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8122523963562595" />
-      <entry key="MS500" value="0.9611533309065416" />
-      <entry key="S2" value="1.198139417371448" />
-      <entry key="S5" value="1.5299564949027977" />
-      <entry key="S10" value="1.728748787231642" />
-      <entry key="S30" value="1.9026054355194024" />
-      <entry key="S60" value="2.1170529010340116" />
-      <entry key="M2" value="3.561072800982412" />
-      <entry key="M5" value="18.288255471556038" />
-      <entry key="M10" value="65.87870218062083" />
-      <entry key="M15" value="116.34684231193707" />
-      <entry key="M30" value="243.7901598309673" />
-      <entry key="H1" value="425.3953207234679" />
-      <entry key="H2" value="709.8447706131234" />
-      <entry key="H4" value="1246.3869855237535" />
-      <entry key="D1" value="3208.4819972379582" />
-      <entry key="W1" value="4037.3003649013294" />
+      <entry key="MS100" value="1.3016388550754718" />
+      <entry key="MS500" value="2.6179027481287838" />
+      <entry key="S2" value="7.046068235312262" />
+      <entry key="S5" value="11.871254801713022" />
+      <entry key="S10" value="16.859197752167397" />
+      <entry key="S30" value="26.15014424355778" />
+      <entry key="S60" value="31.927714934622646" />
+      <entry key="M2" value="37.62791886952569" />
+      <entry key="M5" value="49.54770287514477" />
+      <entry key="M10" value="70.77978195839383" />
+      <entry key="M15" value="92.29904519672067" />
+      <entry key="M30" value="168.40037021344673" />
+      <entry key="H1" value="335.88388487067255" />
+      <entry key="H2" value="637.1512217676985" />
+      <entry key="H4" value="1191.2869124970503" />
+      <entry key="D1" value="3283.125850308116" />
+      <entry key="W1" value="4199.79405680522" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -192,7 +191,9 @@
       <workItem from="1795784715005" duration="3728000" />
       <workItem from="1795887976025" duration="8057000" />
       <workItem from="1796068173791" duration="5563000" />
-      <workItem from="1796153979360" duration="4420000" />
+      <workItem from="1796153979360" duration="5463000" />
+      <workItem from="1796246918581" duration="3127000" />
+      <workItem from="1796250216492" duration="7000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -278,7 +279,14 @@
       <option name="presentableId" value="LOCAL−00012" />
       <updated>1796073737662</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL−00013" summary="Started writing methods and HTML/Jinja to edit stays in the app. Updated AI-documentation in readme">
+      <option name="closed" value="true" />
+      <created>1796158481883</created>
+      <option name="number" value="LOCAL−00013" />
+      <option name="presentableId" value="LOCAL−00013" />
+      <updated>1796158481883</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -308,6 +316,7 @@
     <MESSAGE value="Added some more progress to the add stay method, form, html and route. (Not finished)" />
     <MESSAGE value="Added some more progress to the add stay method, form, html and route. (Not finished). Added updated note on AI in README" />
     <MESSAGE value="Finished method and static method, html-form and class to add new stay. Fixed error handling to add stay after testing. Seems to work as intended. Updated README" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished method and static method, html-form and class to add new stay. Fixed error handling to add stay after testing. Seems to work as intended. Updated README" />
+    <MESSAGE value="Started writing methods and HTML/Jinja to edit stays in the app. Updated AI-documentation in readme" />
+    <option name="LAST_COMMIT_MESSAGE" value="Started writing methods and HTML/Jinja to edit stays in the app. Updated AI-documentation in readme" />
   </component>
 </project>

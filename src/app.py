@@ -41,12 +41,12 @@ def stays():
     return render_template("stays.html", stays=stays)
 
 @app.route("/stays/add", methods=["GET", "POST"])
-def stay_form():
+def add_stay():
     if request.method == "GET":
         pets = stay_repository.get_pets()
         rooms = stay_repository.get_rooms()
 
-        return render_template("stay_form.html", pets=pets, rooms=rooms)
+        return render_template("stay_form.html", pets=pets, rooms=rooms, stay=None)
 
     form = request.form
     try:
@@ -57,10 +57,42 @@ def stay_form():
             form.get("check_out"),
         )
     except ValueError as e:
+        # ref line 14: Allow message to confirm the stay was succesfully deleted when redirected to /feedback page
         flash(f"Noe gikk galt: {e}")
         return redirect("/feedback", 303)
 
     stay_repository.add_stay(new_stay)
+    return redirect("/stays", code=303)
+
+
+@app.route("/stays/edit/<int:stay_id>", methods=["GET", "POST"])
+def edit_stay(stay_id: int):
+
+    stay = stay_repository.get_stay(stay_id)
+
+    if request.method == "GET":
+        if stay == None:
+            return "Stay not found", 404
+        else:
+            pets = stay_repository.get_pets()
+            rooms = stay_repository.get_rooms()
+
+            return render_template("stay_form.html", pets=pets, rooms=rooms, stay=stay)
+
+    form = request.form
+    try:
+        updated_stay = Stay(
+            form.get("pet_id"),
+            form.get("room_id"),
+            form.get("check_in"),
+            form.get("check_out"),
+        )
+    except ValueError as e:
+        # ref line 14: Allow message to confirm the stay was succesfully deleted when redirected to /feedback page
+        flash(f"Noe gikk galt: {e}")
+        return redirect("/feedback", 303)
+
+    stay_repository.update_stay(stay_id, updated_stay)
     return redirect("/stays", code=303)
 
 
