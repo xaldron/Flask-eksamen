@@ -1,6 +1,6 @@
 # Class that takes in database connection object to easily connect to the database in the methods belonging to this class.
 class StayRepository:
-    '''Takes inn database class object to use as connection in this class methods. '''
+    '''Takes in database class object to use as connection in this class methods. '''
     def __init__(self, database):
         self.database = database
 
@@ -47,6 +47,7 @@ class StayRepository:
 
     # Query to get all pet id's, name and owner name with JOIN on pet and owner ID.
     def get_pets(self):
+        '''Does not take in any paramters. The method returns a list of all pets with corresponding id, name, species and owners name'''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -61,6 +62,7 @@ class StayRepository:
 
     # Query to get all columns from a single stay
     def get_stay(self, stay_id):
+        '''Takes in stay_id as parameter and returns all colums from mathing stay in stays table'''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -79,6 +81,7 @@ class StayRepository:
 
     # Takes in stay class object to insert its values into the stay database table
     def add_stay(self, stay):
+        '''Takes in a Stay object from models.stay.py and uses its values as parameters to add stay in to the stays table in the database '''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -92,6 +95,7 @@ class StayRepository:
 
     # Takes in a stay_id and a Stay object which values are updated according to new params
     def update_stay(self, stay_id, stay):
+        '''Takes in a stay_id and Stay object from models.stay.py and uses its values as parameters to update the corresponding stay_id/stay values in the stays table in the database '''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -107,6 +111,7 @@ class StayRepository:
 
     # Takes in stay_id as parameter and deletes that stay from stays table
     def delete_stay(self, stay_id):
+        '''takes in a stay_id and deletes that stay from the stays table in the database'''
         with self.database.connect() as connection:
             with connection.cursor() as cursor:
                 cursor.execute(
@@ -121,7 +126,34 @@ class StayRepository:
 
 # Validation method(s):
 
-
-    # def room_check(self, stay_id: int):
-    #     with self.database.connect() as connection:
-    #         with connection.cursor() as cursor:
+    # Takes in room id, dates for check in and check out and (optionally) stay id and uses these parameters to check if a specific room is already booked within those dates.
+    def room_check(self, room_id: int, check_in, check_out, stay_id=None):
+        '''Takes in room_id, check_in and check_out and uses the values to check if a room is already booked when trying to book the same room within the same time frame. stay_id is optional. Used for editing a specific stay without the method preventing you from doing so for that specific stay'''
+        with self.database.connect() as connection:
+            with connection.cursor() as cursor:
+                if stay_id is None:
+                    cursor.execute(
+                        '''
+                        SELECT *
+                        FROM stays
+                        WHERE room_id = %s
+                          and (check_in < %s
+                            and check_out > %s)
+                        ''',
+                        (room_id, check_out, check_in),
+                    )
+                else:
+                    cursor.execute(
+                        '''
+                        SELECT *
+                        FROM stays
+                        WHERE room_id = %s and (check_in < %s
+                            and check_out > %s)
+                            and stay_id != %s
+                        ''',
+                        (room_id, check_out, check_in, stay_id),
+                    )
+                if len(cursor.fetchall()) == 0:
+                    return True
+                else:
+                    return False

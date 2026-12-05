@@ -13,6 +13,7 @@ Forbedringer:
 - CHECK constraint på check_out og check_in for å unngå at innsjekk er senere enn utsjekk.
 - FLASH-message i CRUD-metodene. KI lærte meg at Flask har en innebygd metode for å vise en melding ved redirect, da jeg ikke fikk det til på måten jeg forsøkte først (legge inn message="relevant tilbakemnelding til brukeren her" som parameter i redirect())
 - La Stay.__init__ selv kalle den statiske validate_dates metoden
+- if statement i room_check metoden for at ikke koden skal blokkere dato-endringer for det samme oppholdet. 
 
 Feilsøking: 
 Hjelp til generell feilsøking der jeg ikke selv fant ut av feil via dokumentasjon, debug e.l.
@@ -43,4 +44,6 @@ tester:
 | delete_stay  | Gyldig  | stay_id  | opphold slettes fra stays i databasen og vises ikke lenger i listen over opphold i applikasjon eller i database.   | Som forventet. Kontrollsjekket med spørring opp mot databasen.   |
 |  add_stay | Ugyldig   | dato for innsjekk, senere enn utsjekk   | Enten at det fanges opp av error i app.py eller at appen kræsjer   | Appen kræsjer med mysql.connector.error uten redirect.   |
 |  add_stay | Gyldig   | dato for innsjekk, senere enn utsjekk   | Enten at det fanges opp av error i app.py eller at appen kræsjer  | Fanges opp av error i app.py denne gangen etter å rettet på kode. Videresendes til /feedback med relevant tilbakemelding på hva som gikk galt til bruker.    |
-|   |   |   |   |   |
+|  edit_stay/add stay | Ugyldig   | reservere samme rom innenfor samme tidsrom som annet opphold  | rommet reserveres og to ulike dyr registreres på samme rom innenfor samme periode   | Som forventet. Lager metode som validerer/sjekker om rom er opptatt.   |
+|  edit_stay/add stay | Ugyldig   | reservere samme rom innenfor samme tidsrom som annet opphold  | rommet reserveres ikke. Videresendes til feedback som forteller bruker hva som gikk galt.    | Som forventet. MEN, i edit-stay gjør det også at jeg ikke kan endre samme reservasjon innenfor samme periode. Jobber med løsning.     |
+|  edit_stay | Gyldig   | reservere samme rom innenfor samme tidsrom med for opphold  | Oppholdet endres som det skal.     | Som forventet.      |

@@ -10,7 +10,7 @@ USE dyrepensjonat;
 CREATE TABLE IF NOT EXISTS owners (
     owner_id INT AUTO_INCREMENT,
     name VARCHAR(100) NOT NULL,
-    phone VARCHAR(20) not null,
+    phone VARCHAR(20) NOT NULL,
     email VARCHAR(120) NOT NULL,
 
     PRIMARY KEY (owner_id),
