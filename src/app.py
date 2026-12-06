@@ -38,6 +38,12 @@ def index():
     return render_template("base.html")
 
 
+# Get route to the about page of the project
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+
 # Get route to the feedback page of the web server
 @app.get("/feedback")
 def feedback():
