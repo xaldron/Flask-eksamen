@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Updated README test documentation with testing of empty date field in the app. Added an about page to the app with some info about the project and credits to teacher repos.">
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Updated README. Work in progress.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/.env example" beforeDir="false" afterPath="$PROJECT_DIR$/src/.env example" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,7 +19,7 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="32" />
+    <option name="cachedIndexableFilesCount" value="33" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -63,61 +62,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1103435337802876" />
-      <entry key="MS500" value="1.7772721298910379" />
-      <entry key="S2" value="3.7317481703818807" />
-      <entry key="S5" value="7.507610974833489" />
-      <entry key="S10" value="12.94613355148391" />
-      <entry key="S30" value="29.59246929510735" />
-      <entry key="S60" value="49.004555745659594" />
-      <entry key="M2" value="87.86447781237038" />
-      <entry key="M5" value="203.68202712930588" />
-      <entry key="M10" value="357.47724586635417" />
-      <entry key="M15" value="476.21983832677716" />
-      <entry key="M30" value="752.8977193981284" />
-      <entry key="H1" value="1189.4573626623437" />
-      <entry key="H2" value="1801.3160513293278" />
-      <entry key="H4" value="2609.6954418346386" />
-      <entry key="D1" value="5527.264294077375" />
-      <entry key="W1" value="7023.883750951501" />
+      <entry key="MS100" value="1.2172310370156567" />
+      <entry key="MS500" value="3.405115382681371" />
+      <entry key="S2" value="12.430662090973016" />
+      <entry key="S5" value="29.1920077908937" />
+      <entry key="S10" value="55.85295640484302" />
+      <entry key="S30" value="127.27543603914957" />
+      <entry key="S60" value="173.4924876035789" />
+      <entry key="M2" value="213.38217775142874" />
+      <entry key="M5" value="298.00280365174217" />
+      <entry key="M10" value="459.3931743892521" />
+      <entry key="M15" value="605.9701257389296" />
+      <entry key="M30" value="948.5616610443449" />
+      <entry key="H1" value="1447.9353388890445" />
+      <entry key="H2" value="2118.5050714913905" />
+      <entry key="H4" value="2976.788399901442" />
+      <entry key="D1" value="5976.798075192967" />
+      <entry key="W1" value="7509.0304470118535" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="9.056213175786241E-278" />
-      <entry key="S30" value="4.953567607842911E-93" />
-      <entry key="S60" value="8.855291347852538E-47" />
-      <entry key="M2" value="1.2827844047964362E-23" />
-      <entry key="M5" value="1.046591324586054E-9" />
-      <entry key="M10" value="4.5859236022262806E-5" />
-      <entry key="M15" value="0.0016718933086077338" />
-      <entry key="M30" value="0.08316467262717751" />
-      <entry key="H1" value="1.175807063892066" />
-      <entry key="H2" value="7.514785198013304" />
-      <entry key="H4" value="28.155218386739303" />
-      <entry key="D1" value="188.2543832323389" />
-      <entry key="W1" value="294.17923090952837" />
+      <entry key="S10" value="2.785612487029168E-306" />
+      <entry key="S30" value="1.5520633699975713E-102" />
+      <entry key="S60" value="1.5674674525816058E-51" />
+      <entry key="M2" value="5.396988716403996E-26" />
+      <entry key="M5" value="1.1732113772645206E-10" />
+      <entry key="M10" value="1.5354171358335998E-5" />
+      <entry key="M15" value="8.061359171139646E-4" />
+      <entry key="M30" value="0.05774823806838378" />
+      <entry key="H1" value="0.9797967463078037" />
+      <entry key="H2" value="6.859880262023487" />
+      <entry key="H4" value="26.900408946133695" />
+      <entry key="D1" value="186.82934615610336" />
+      <entry key="W1" value="293.86007102544266" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.05922270843265" />
-      <entry key="MS500" value="1.7613126151594527" />
-      <entry key="S2" value="3.721268024632839" />
-      <entry key="S5" value="7.497965248099058" />
-      <entry key="S10" value="12.937352935354948" />
-      <entry key="S30" value="29.5857855356174" />
-      <entry key="S60" value="48.999073776065266" />
-      <entry key="M2" value="87.85956874688316" />
-      <entry key="M5" value="203.6775293917824" />
-      <entry key="M10" value="357.47337217729375" />
-      <entry key="M15" value="476.217924855578" />
-      <entry key="M30" value="752.976824516108" />
-      <entry key="H1" value="1190.6273655227926" />
-      <entry key="H2" value="1808.823963741879" />
-      <entry key="H4" value="2637.871586165602" />
-      <entry key="D1" value="5716.07126878491" />
-      <entry key="W1" value="7318.981950900804" />
+      <entry key="MS100" value="1.1757786204195262" />
+      <entry key="MS500" value="3.3814493972049973" />
+      <entry key="S2" value="12.408748567408997" />
+      <entry key="S5" value="29.171426253795577" />
+      <entry key="S10" value="55.83301089093864" />
+      <entry key="S30" value="127.25995299718025" />
+      <entry key="S60" value="173.48178478094974" />
+      <entry key="M2" value="213.37538753445196" />
+      <entry key="M5" value="297.99852147112676" />
+      <entry key="M10" value="459.3893892652046" />
+      <entry key="M15" value="605.967313776928" />
+      <entry key="M30" value="948.6154892070796" />
+      <entry key="H1" value="1448.909699095806" />
+      <entry key="H2" value="2125.358364091378" />
+      <entry key="H4" value="3003.708641575639" />
+      <entry key="D1" value="6164.175802552721" />
+      <entry key="W1" value="7803.808486159665" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -195,7 +194,8 @@
       <workItem from="1796246918581" duration="3127000" />
       <workItem from="1796250216492" duration="135000" />
       <workItem from="1796487316492" duration="13788000" />
-      <workItem from="1796574094012" duration="8458000" />
+      <workItem from="1796574094012" duration="8483000" />
+      <workItem from="1796677847431" duration="1281000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -309,7 +309,14 @@
       <option name="presentableId" value="LOCAL−00016" />
       <updated>1796576884665</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL−00017" summary="Updated README. Work in progress.">
+      <option name="closed" value="true" />
+      <created>1796583296746</created>
+      <option name="number" value="LOCAL−00017" />
+      <option name="presentableId" value="LOCAL−00017" />
+      <updated>1796583296746</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -343,7 +350,8 @@
     <MESSAGE value="Finished method to edit stays in app and updated link in stays.html. Started working on method to check if room is occupied in stay_repository." />
     <MESSAGE value="Finished core app functions, methods for CRUD. Updated docstrings for all classes and methods. Ran tests and documentet in README. Added new layers and blocks of code to validate input, reject empty data and error handling. To be tested more extensively. Updated app.run call with .env debug variable, host and port." />
     <MESSAGE value="Updated README test documentation with testing of empty date field in the app. Added an about page to the app with some info about the project and credits to teacher repos." />
-    <option name="LAST_COMMIT_MESSAGE" value="Updated README test documentation with testing of empty date field in the app. Added an about page to the app with some info about the project and credits to teacher repos." />
+    <MESSAGE value="Updated README. Work in progress." />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated README. Work in progress." />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Flask_eksamen$app.coverage" NAME="app Coverage Results" MODIFIED="1796492257609" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
