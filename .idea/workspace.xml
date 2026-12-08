@@ -4,8 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Finished README. Made some small cosmetic changes to app.py.">
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added commit history text file and videopresentation">
+      <change afterPath="$PROJECT_DIR$/commit_historikk.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eksamensvideo.mp4" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,7 +22,7 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="33" />
+    <option name="cachedIndexableFilesCount" value="853" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -61,23 +65,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0077585351206018" />
-      <entry key="MS500" value="1.378404227417938" />
-      <entry key="S2" value="1.8261428376112394" />
-      <entry key="S5" value="3.0337026016875264" />
-      <entry key="S10" value="6.163938592799581" />
-      <entry key="S30" value="13.223704169223607" />
-      <entry key="S60" value="16.56326900440819" />
-      <entry key="M2" value="18.622896561652663" />
-      <entry key="M5" value="20.076183471404377" />
-      <entry key="M10" value="26.742658576306187" />
-      <entry key="M15" value="54.64205341751549" />
-      <entry key="M30" value="247.9918876137065" />
-      <entry key="H1" value="742.9308382291299" />
-      <entry key="H2" value="1543.935594057392" />
-      <entry key="H4" value="2583.2041161188795" />
-      <entry key="D1" value="5952.148271358202" />
-      <entry key="W1" value="7651.111076446053" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000017242918" />
+      <entry key="S2" value="1.0252964472780726" />
+      <entry key="S5" value="2.0458155696732527" />
+      <entry key="S10" value="4.966570605722104" />
+      <entry key="S30" value="11.103571873831337" />
+      <entry key="S60" value="15.240955230558601" />
+      <entry key="M2" value="21.028889274351627" />
+      <entry key="M5" value="28.865021944097222" />
+      <entry key="M10" value="37.81679562677965" />
+      <entry key="M15" value="63.541696194611184" />
+      <entry key="M30" value="246.3652343912054" />
+      <entry key="H1" value="731.6190978331427" />
+      <entry key="H2" value="1531.2669759390433" />
+      <entry key="H4" value="2575.27492369125" />
+      <entry key="D1" value="5959.539516052241" />
+      <entry key="W1" value="7666.345470262923" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -85,37 +89,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="6.068313179032427E-145" />
-      <entry key="S60" value="9.801167249853249E-73" />
-      <entry key="M2" value="1.349556726886076E-36" />
-      <entry key="M5" value="6.738948223126753E-15" />
-      <entry key="M10" value="1.1636819822820245E-7" />
-      <entry key="M15" value="3.110380754032483E-5" />
-      <entry key="M30" value="0.011343351253560034" />
-      <entry key="H1" value="0.4342474872109182" />
-      <entry key="H2" value="4.56685471669702" />
-      <entry key="H4" value="21.94872072483863" />
-      <entry key="D1" value="180.60099927467184" />
-      <entry key="W1" value="292.4401618991525" />
+      <entry key="S30" value="5.792094202337864E-147" />
+      <entry key="S60" value="9.575503412769818E-74" />
+      <entry key="M2" value="4.2182571555798056E-37" />
+      <entry key="M5" value="4.232226309521076E-15" />
+      <entry key="M10" value="9.221948478346178E-8" />
+      <entry key="M15" value="2.6636212869743527E-5" />
+      <entry key="M30" value="0.010497136412373712" />
+      <entry key="H1" value="0.4177361350954886" />
+      <entry key="H2" value="4.479190784176734" />
+      <entry key="H4" value="21.737039529093188" />
+      <entry key="D1" value="180.30952918960463" />
+      <entry key="W1" value="292.37269148158333" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9734305798570742" />
-      <entry key="MS500" value="1.3688828939263367" />
-      <entry key="S2" value="1.8229798495738616" />
-      <entry key="S5" value="3.0316041562284535" />
-      <entry key="S10" value="6.161816565205764" />
-      <entry key="S30" value="13.222183517758529" />
-      <entry key="S60" value="16.562314789729967" />
-      <entry key="M2" value="18.622359458093772" />
-      <entry key="M5" value="20.075937643908283" />
-      <entry key="M10" value="26.74236624550094" />
-      <entry key="M15" value="54.64159111175052" />
-      <entry key="M30" value="248.00201996098968" />
-      <entry key="H1" value="743.3623086131511" />
-      <entry key="H2" value="1548.497823446778" />
-      <entry key="H4" value="2605.1688817128024" />
-      <entry key="D1" value="6133.2793447990025" />
-      <entry key="W1" value="7944.46476718688" />
+      <entry key="MS100" value="0.9659363289248456" />
+      <entry key="MS500" value="0.993092497148377" />
+      <entry key="S2" value="1.0234542020487358" />
+      <entry key="S5" value="2.0412644474182384" />
+      <entry key="S10" value="4.95714102727836" />
+      <entry key="S30" value="11.094849685749104" />
+      <entry key="S60" value="15.235222480960976" />
+      <entry key="M2" value="21.0255108602584" />
+      <entry key="M5" value="28.86347918102135" />
+      <entry key="M10" value="37.815851475395924" />
+      <entry key="M15" value="63.54082116424557" />
+      <entry key="M30" value="246.37436921349817" />
+      <entry key="H1" value="732.0340411077701" />
+      <entry key="H2" value="1535.741569375109" />
+      <entry key="H4" value="2597.02782291049" />
+      <entry key="D1" value="6140.378258849411" />
+      <entry key="W1" value="7959.6314790956585" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -195,7 +199,8 @@
       <workItem from="1796487316492" duration="13788000" />
       <workItem from="1796574094012" duration="8483000" />
       <workItem from="1796677847431" duration="2913000" />
-      <workItem from="1796758123505" duration="3456000" />
+      <workItem from="1796758123505" duration="4147000" />
+      <workItem from="1796767009352" duration="163000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -330,7 +335,21 @@
       <option name="presentableId" value="LOCAL−00019" />
       <updated>1796761430676</updated>
     </task>
-    <option name="localTasksCounter" value="20" />
+    <task id="LOCAL−00020" summary="Updated .gitignore">
+      <option name="closed" value="true" />
+      <created>1796761605861</created>
+      <option name="number" value="LOCAL−00020" />
+      <option name="presentableId" value="LOCAL−00020" />
+      <updated>1796761605861</updated>
+    </task>
+    <task id="LOCAL−00021" summary="Updated .gitignore">
+      <option name="closed" value="true" />
+      <created>1796761621403</created>
+      <option name="number" value="LOCAL−00021" />
+      <option name="presentableId" value="LOCAL−00021" />
+      <updated>1796761621403</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -366,7 +385,9 @@
     <MESSAGE value="Updated README test documentation with testing of empty date field in the app. Added an about page to the app with some info about the project and credits to teacher repos." />
     <MESSAGE value="Updated README. Work in progress." />
     <MESSAGE value="Finished README. Made some small cosmetic changes to app.py." />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished README. Made some small cosmetic changes to app.py." />
+    <MESSAGE value="Updated .gitignore" />
+    <MESSAGE value="Added commit history text file and videopresentation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added commit history text file and videopresentation" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Flask_eksamen$app.coverage" NAME="app Coverage Results" MODIFIED="1796492257609" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
