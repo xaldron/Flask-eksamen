@@ -39,7 +39,7 @@ def index():
 
 
 # Get route to the about page of the project
-@app.route("/about")
+@app.get("/about")
 def about():
     return render_template("about.html")
 

@@ -151,3 +151,5 @@ I oppgaven har jeg benyttet HTML inheritance, hvor de ulike HTML-filene bygger p
 Løsningen har også begrensninger hva gjelder brukervennlighet og universell utforming, noe som normalt ville vært noe jeg hadde prioritert høyt i en ekte løsning.
 
 Appen har også feil/begrensning i at det ikke finnes noen historikk over tidligere opphold, som ville gjort det tilnærmet umulig for en bruker å finne igjen historiske data så snart et opphold er slettet fra systemet.
+
+En annen feil, eller begrensning, i koden er mangefull bruk av typehints i funksjonene og metodene. Jeg er kjent med typehinting, men har hatt begrenset undervisning i det. Jeg ønsker å bli vant med å ha med typehints som praksis og prøvd å legge det til i koden der det har vært naturleg. Dette er uansett noe som absolutt burde vært benyttet mer i denne koden, og som ville ha forbedret den. 
