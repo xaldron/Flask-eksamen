@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Added commit history text file and videopresentation">
-      <change afterPath="$PROJECT_DIR$/commit_historikk.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eksamensvideo.mp4" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Flask-eksamen.iml" afterDir="false" />
+    <list default="true" id="2a414271-5bc5-40bc-8328-acc0f25e707a" name="Changes" comment="Fixed faulty name on .env-example file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,7 +19,7 @@
     </colors>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="853" />
+    <option name="cachedIndexableFilesCount" value="29" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -65,23 +62,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000017242918" />
-      <entry key="S2" value="1.0252964472780726" />
-      <entry key="S5" value="2.0458155696732527" />
-      <entry key="S10" value="4.966570605722104" />
-      <entry key="S30" value="11.103571873831337" />
-      <entry key="S60" value="15.240955230558601" />
-      <entry key="M2" value="21.028889274351627" />
-      <entry key="M5" value="28.865021944097222" />
-      <entry key="M10" value="37.81679562677965" />
-      <entry key="M15" value="63.541696194611184" />
-      <entry key="M30" value="246.3652343912054" />
-      <entry key="H1" value="731.6190978331427" />
-      <entry key="H2" value="1531.2669759390433" />
-      <entry key="H4" value="2575.27492369125" />
-      <entry key="D1" value="5959.539516052241" />
-      <entry key="W1" value="7666.345470262923" />
+      <entry key="MS100" value="1.2284917239337467" />
+      <entry key="MS500" value="1.8770490213522577" />
+      <entry key="S2" value="3.0097924572938646" />
+      <entry key="S5" value="4.865101984950768" />
+      <entry key="S10" value="6.721056845459038" />
+      <entry key="S30" value="9.54402836397858" />
+      <entry key="S60" value="12.487927954369352" />
+      <entry key="M2" value="18.339074123122" />
+      <entry key="M5" value="32.000511299158056" />
+      <entry key="M10" value="46.05462840394325" />
+      <entry key="M15" value="69.89514852889214" />
+      <entry key="M30" value="236.9585685744583" />
+      <entry key="H1" value="705.550115506522" />
+      <entry key="H2" value="1502.2272650655984" />
+      <entry key="H4" value="2554.198599933033" />
+      <entry key="D1" value="5965.436909306123" />
+      <entry key="W1" value="7686.199236039347" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -89,37 +86,37 @@
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
-      <entry key="S30" value="5.792094202337864E-147" />
-      <entry key="S60" value="9.575503412769818E-74" />
-      <entry key="M2" value="4.2182571555798056E-37" />
-      <entry key="M5" value="4.232226309521076E-15" />
-      <entry key="M10" value="9.221948478346178E-8" />
-      <entry key="M15" value="2.6636212869743527E-5" />
-      <entry key="M30" value="0.010497136412373712" />
-      <entry key="H1" value="0.4177361350954886" />
-      <entry key="H2" value="4.479190784176734" />
-      <entry key="H4" value="21.737039529093188" />
-      <entry key="D1" value="180.30952918960463" />
-      <entry key="W1" value="292.37269148158333" />
+      <entry key="S30" value="1.4836348049272393E-150" />
+      <entry key="S60" value="1.532524102721805E-75" />
+      <entry key="M2" value="5.336492470483323E-38" />
+      <entry key="M5" value="1.851049455897759E-15" />
+      <entry key="M10" value="6.098840299983146E-8" />
+      <entry key="M15" value="2.0218806853603792E-5" />
+      <entry key="M30" value="0.009145603400547419" />
+      <entry key="H1" value="0.38991757059912946" />
+      <entry key="H2" value="4.327478728058717" />
+      <entry key="H4" value="21.365747202334877" />
+      <entry key="D1" value="179.7925233900345" />
+      <entry key="W1" value="292.25278302699286" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659363289248456" />
-      <entry key="MS500" value="0.993092497148377" />
-      <entry key="S2" value="1.0234542020487358" />
-      <entry key="S5" value="2.0412644474182384" />
-      <entry key="S10" value="4.95714102727836" />
-      <entry key="S30" value="11.094849685749104" />
-      <entry key="S60" value="15.235222480960976" />
-      <entry key="M2" value="21.0255108602584" />
-      <entry key="M5" value="28.86347918102135" />
-      <entry key="M10" value="37.815851475395924" />
-      <entry key="M15" value="63.54082116424557" />
-      <entry key="M30" value="246.37436921349817" />
-      <entry key="H1" value="732.0340411077701" />
-      <entry key="H2" value="1535.741569375109" />
-      <entry key="H4" value="2597.02782291049" />
-      <entry key="D1" value="6140.378258849411" />
-      <entry key="W1" value="7959.6314790956585" />
+      <entry key="MS100" value="0.9812123926925447" />
+      <entry key="MS500" value="1.3767843296598743" />
+      <entry key="S2" value="2.7636123514678115" />
+      <entry key="S5" value="4.748755829964853" />
+      <entry key="S10" value="6.659032956682721" />
+      <entry key="S30" value="9.522177802684373" />
+      <entry key="S60" value="12.476471605810419" />
+      <entry key="M2" value="18.33269282213069" />
+      <entry key="M5" value="31.997338972807626" />
+      <entry key="M10" value="46.052729108483746" />
+      <entry key="M15" value="69.89362795732407" />
+      <entry key="M30" value="236.96609569527965" />
+      <entry key="H1" value="705.9372095370435" />
+      <entry key="H2" value="1506.5501936017497" />
+      <entry key="H4" value="2575.579881589036" />
+      <entry key="D1" value="6145.757119813085" />
+      <entry key="W1" value="7979.364960550979" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -200,7 +197,8 @@
       <workItem from="1796574094012" duration="8483000" />
       <workItem from="1796677847431" duration="2913000" />
       <workItem from="1796758123505" duration="4147000" />
-      <workItem from="1796767009352" duration="163000" />
+      <workItem from="1796767009352" duration="465000" />
+      <workItem from="1796768162537" duration="27000" />
     </task>
     <task id="LOCAL−00001" summary="Added first base files and folders for the first backend-developer course exam">
       <option name="closed" value="true" />
@@ -349,7 +347,14 @@
       <option name="presentableId" value="LOCAL−00021" />
       <updated>1796761621403</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL−00022" summary="Fixed faulty name on .env-example file">
+      <option name="closed" value="true" />
+      <created>1796767464112</created>
+      <option name="number" value="LOCAL−00022" />
+      <option name="presentableId" value="LOCAL−00022" />
+      <updated>1796767464112</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -387,7 +392,8 @@
     <MESSAGE value="Finished README. Made some small cosmetic changes to app.py." />
     <MESSAGE value="Updated .gitignore" />
     <MESSAGE value="Added commit history text file and videopresentation" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added commit history text file and videopresentation" />
+    <MESSAGE value="Fixed faulty name on .env-example file" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed faulty name on .env-example file" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Flask_eksamen$app.coverage" NAME="app Coverage Results" MODIFIED="1796492257609" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />

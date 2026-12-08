@@ -6,9 +6,6 @@ Hei. Mitt navn er Jøran Tvedt, og jeg studerer backend-utvikling ved Goxstad Ak
 
 Under følger instrukser for oppsett av appen, KI-dokumentasjon, testdokumentasjon med mer. Bruk innholdsfortegnelsen under for å navigere.
 
-Lenke til videopresentasjon og refleksjon finner du her:  
-*(to be added here)*
-
 ## Innholdsfortegnelse
 
 - [Opprette databasen som brukes i appen](#opprette-databasen-som-brukes-i-appen)
@@ -126,7 +123,7 @@ I `app.py` kan man da opprette et objekt (`stay_repository = StayRepository(Data
 
 ### Oppgave 3
 
-Lenke til videopresentasjon og refleksjon finner du øverst i denne `.md`-filen.
+Videopresentasjon. Leveres inn som en del av oppgavebesvarelsen i WiseFlow
 
 ## Tester
 
