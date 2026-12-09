@@ -4,6 +4,8 @@
 
 Hei. Mitt navn er Jøran Tvedt, og jeg studerer backend-utvikling ved Goxstad Akademiet. Dette prosjektet er min eksamensbesvarelse for høstsemesteret 2026 og er skrevet i Python med Flask og MySQL.
 
+https://github.com/xaldron/Flask-eksamen
+
 Under følger instrukser for oppsett av appen, KI-dokumentasjon, testdokumentasjon med mer. Bruk innholdsfortegnelsen under for å navigere.
 
 ## Innholdsfortegnelse
